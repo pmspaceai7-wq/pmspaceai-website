@@ -87,6 +87,8 @@ export default function FreeToolsPage() {
                 <Link
                   key={tool.href}
                   href={tool.href}
+                  target={tool.target}
+                  rel={tool.rel}
                   className="group flex flex-col bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-blue-500/60 hover:bg-gray-900 transition-colors duration-300"
                 >
                   <div className="flex items-center justify-between mb-4">

@@ -6,6 +6,7 @@ import {
   ClipboardList,
   FileSearch,
   ScanLine,
+  CalendarClock,
 } from "lucide-react";
 
 export type FreeTool = {
@@ -16,6 +17,8 @@ export type FreeTool = {
   icon: typeof Calculator;
   color: string;
   badge: string;
+  target?: "_blank";
+  rel?: string;
 };
 
 export const FREE_TOOLS: FreeTool[] = [
@@ -88,5 +91,17 @@ export const FREE_TOOLS: FreeTool[] = [
     icon: ScanLine,
     color: "from-indigo-500 to-cyan-500",
     badge: "CAD Extractor",
+  },
+  {
+    href: "https://spaceai-llmpc.ngrok.app/ifcgraph/login",
+    title: "Construction Scheduler",
+    shortTitle: "Construction Scheduler",
+    description:
+      "Generate and manage construction schedules using IFC building models.",
+    icon: CalendarClock,
+    color: "from-violet-500 to-indigo-500",
+    badge: "IFC Scheduler",
+    target: "_blank",
+    rel: "noopener noreferrer",
   },
 ];
