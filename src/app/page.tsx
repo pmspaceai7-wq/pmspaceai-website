@@ -7,6 +7,9 @@ import { CallToAction } from "@/sections/CallToAction";
 import { Footer } from "@/sections/Footer";
 import { Solutions } from "@/sections/Solutions";
 import { KeyBenefits } from "@/sections/KeyBenefits";
+import { TrustSecurity } from "@/sections/TrustSecurity";
+import { DeeperInsights } from "@/sections/DeeperInsights";
+import Link from "next/link";
 import { Insights } from "@/sections/Insights";
 import { AdvancedFeatures } from "@/sections/AdvancedFeatures";
 import CopilotPopupClient from "@/components/CopilotPopupClient";
@@ -17,12 +20,13 @@ import AdditionalFeaturesPage from "@/components/additionalFeatures";
 import SystemOfIntelligence from "@/sections/SystemofIntelligence";
 import type { Metadata } from "next";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd, ReviewJsonLd } from "@/components/JsonLd";
 import { getAllBlogPosts } from "@/lib/blogs";
 //changes
 export const metadata: Metadata = {
-  title: "Space AI - AI Construction Management Platform | #1 Software 2026",
+  title: "Space AI - AI Construction Management Platform",
   description:
-    "Space AI is the leading AI construction management platform for scheduling, cost tracking, and project delivery. Predict delays 45 days ahead. Free tier available. Start your free trial today.",
+    "Space AI is the leading AI construction management platform for scheduling, cost tracking, and delivery. Predict delays 45 days ahead. Free tier available.",
   keywords: [
     "space ai",
     "ai construction management",
@@ -41,7 +45,7 @@ export const metadata: Metadata = {
     canonical: "https://pmspace.ai",
   },
   openGraph: {
-    title: "Space AI - AI Construction Management Platform | #1 Software 2026",
+    title: "Space AI - AI Construction Management Platform",
     description: "Space AI - The #1 AI construction management platform. Predict delays 45 days ahead, optimize schedules, and deliver projects on time. Free tier available.",
     url: "https://pmspace.ai",
     type: "website",
@@ -56,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Space AI - AI Construction Management Platform | #1 Software 2026",
+    title: "Space AI - AI Construction Management Platform",
     description: "Space AI - The #1 AI construction management platform. Predict delays 45 days ahead. Free tier available.",
     images: ["https://pmspace.ai/assets/images/og-image.jpeg"],
   },
@@ -81,6 +85,18 @@ const homeFAQs = [
   {
     question: "Can I use Space AI for small contractors?",
     answer: "Yes, Space AI scales from small specialty contractors to massive infrastructure projects. Our 'Starter' plan is free for up to 3 projects, making it perfect for smaller teams to digitize their daily logs, RFIs, and scheduling."
+  },
+  {
+    question: "How long does it take to implement Space AI on a project?",
+    answer: "Most teams are up and running within a few days. Space AI imports existing schedules, documents, and contacts, so you can start predicting delays and tracking costs in the first week without a long implementation cycle."
+  },
+  {
+    question: "Does Space AI integrate with existing construction software?",
+    answer: "Yes. Space AI connects with common construction tools and file formats, including BIM/IFC models, spreadsheets, and document repositories, so teams can adopt connected workflows without replacing every system at once."
+  },
+  {
+    question: "What kind of ROI can I expect from Space AI?",
+    answer: "Teams typically see fewer schedule overruns and reduced coordination time. By predicting delays weeks in advance, Space AI helps recover schedule time and cut administrative effort across project controls workflows."
   }
 ];
 
@@ -104,12 +120,29 @@ export default function Home() {
   return ( 
     <div className="overflow-x-hidden">
       <FAQSchema faqs={homeFAQs} />
+    <ServiceJsonLd serviceName="AI Construction Management Software" description="AI-powered construction management platform for scheduling, cost tracking, document workflows, and predictive project controls." areaServed={["Worldwide"]} />
+    <ServiceJsonLd serviceName="Construction Scheduling" description="AI-driven predictive scheduling, critical path management, and delay risk detection for construction projects." areaServed={["Worldwide"]} />
+    <ServiceJsonLd serviceName="Construction Cost Management" description="Budget visibility, cost reporting, and forward-looking project controls for construction delivery." areaServed={["Worldwide"]} />
+    <ServiceJsonLd serviceName="Construction Document Management" description="Centralized project knowledge, retrieval, and connected document workflows." areaServed={["Worldwide"]} />
+    <ServiceJsonLd serviceName="RFI and Submittals Management" description="Approval workflows and coordination visibility for requests and submittals." areaServed={["Worldwide"]} />
+    <ReviewJsonLd reviews={[
+      { author: 'Robert "Bobby" Diaz', reviewBody: "We were managing three commercial build-outs with Excel and buried emails. In two days on the Space AI free trial, our RFIs were centralized and the chaos finally stopped.", ratingValue: 5, datePublished: "2026-01-15" },
+      { author: "Sarah Jenkins", reviewBody: "I typed one sentence for a concrete safety checklist, and Space AI built a mobile-ready form in seconds. My field crew actually uses it from the job site.", ratingValue: 5, datePublished: "2026-02-10" },
+      { author: "Marcus Vance", reviewBody: "Procore was too expensive for our team. Space AI gave us a risk-free way to test real document management, contracts, and submittals from my phone.", ratingValue: 5, datePublished: "2026-03-05" },
+    ]} />
   
     <Hero  />
     <SystemOfIntelligence showFreeTierVideo />
     <Solutions/>
     <PlatformFeaturesPage/>
+    <DeeperInsights/>
     <KeyBenefits/>
+    <TrustSecurity/>
+    <section className="py-10 text-center">
+      <Link href="/newsroom/" className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg font-medium hover:shadow-lg transition-shadow">
+        Visit Newsroom
+      </Link>
+    </section>
     <Testimonials />
     <Insights posts={latestBlogPosts}/>
     {/* <Modules/> */}

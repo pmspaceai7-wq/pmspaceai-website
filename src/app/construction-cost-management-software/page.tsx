@@ -11,10 +11,11 @@ import {
   LineChart, Building2, Percent, FileSpreadsheet, Layers, Ban
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Construction Cost Management Software | Space AI | Free Tier",
-  description: "Track every dollar with AI construction cost management. Real-time budget monitoring, job costing, change orders, and predictive forecasting. Free tier available.",
+  description: "Track every dollar with AI construction cost management. Real-time budget monitoring, job costing, change orders, and predictive forecasting.",
   keywords: [
     "construction cost management software",
     "construction cost tracking software",
@@ -180,6 +181,7 @@ export default function ConstructionCostManagementPage() {
   return (
     <>
       {/* Schema Markup */}
+      <ServiceJsonLd serviceName="Construction Cost Management Software" description="Budget visibility, cost reporting, and forward-looking project controls for construction." areaServed={["Worldwide"]} />
       <FAQSchema faqs={faqData} />
       <script
         type="application/ld+json"

@@ -11,10 +11,11 @@ import {
   Cloud, Layers, RefreshCw, History, Filter, Tag
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Construction Document Management Software | Space AI | Free Tier",
-  description: "Organize, search, and share construction documents instantly with AI-powered document management. Auto-classification, version control, and mobile access. Free tier available.",
+  title: "Construction Document Management Software | Space AI",
+  description: "Organize, search, and share construction documents instantly with AI-powered document management. Auto-classification and version control.",
   keywords: [
     "construction document management software",
     "construction document management",
@@ -167,6 +168,7 @@ export default function ConstructionDocumentManagementPage() {
   return (
     <>
       {/* Schema Markup */}
+      <ServiceJsonLd serviceName="Construction Document Management Software" description="Centralized project knowledge, retrieval, and connected document workflows." areaServed={["Worldwide"]} />
       <FAQSchema faqs={faqData} />
       <script
         type="application/ld+json"

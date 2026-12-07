@@ -11,9 +11,10 @@ import {
   Send, Timer, Link2, Bell, Filter, Calendar, Archive
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Construction RFI Management Software | Track RFIs Faster | Space AI",
+  title: "Construction RFI Software | Space AI",
   description: "Streamline RFI workflows with AI-powered tracking. Create, route, and resolve RFIs 60% faster. Never lose an RFI again. Start free.",
   keywords: [
     "construction RFI software",
@@ -233,6 +234,7 @@ export default function ConstructionRFIManagementPage() {
   return (
     <>
       {/* Schema Markup */}
+      <ServiceJsonLd serviceName="RFI and Submittals Management Software" description="Approval workflows and coordination visibility for requests and submittals." areaServed={["Worldwide"]} />
       <FAQSchema faqs={faqData} />
       <script
         type="application/ld+json"

@@ -43,6 +43,16 @@ const BlogsPage = ({ blogPosts }: { blogPosts: BlogPost[] }) => {
           <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-white/70 sm:text-lg">
             Practical construction intelligence, project controls, and AI workflow guidance.
           </p>
+          <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm">
+            {["Scheduling", "Cost Control", "Safety", "Field Operations", "AI", "Project Controls"].map((category) => (
+              <span
+                key={category}
+                className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-white/70"
+              >
+                {category}
+              </span>
+            ))}
+          </div>
           <div className="mt-4 flex flex-wrap justify-center gap-3 text-sm">
             <span className="rounded-full border border-blue-300/20 bg-blue-400/10 px-4 py-2 text-blue-100">
               {sortedPosts.length} articles
