@@ -7,6 +7,9 @@ import { CallToAction } from "@/sections/CallToAction";
 import { Footer } from "@/sections/Footer";
 import { Solutions } from "@/sections/Solutions";
 import { KeyBenefits } from "@/sections/KeyBenefits";
+import { TrustSecurity } from "@/sections/TrustSecurity";
+import { DeeperInsights } from "@/sections/DeeperInsights";
+import Link from "next/link";
 import { Insights } from "@/sections/Insights";
 import { AdvancedFeatures } from "@/sections/AdvancedFeatures";
 import CopilotPopupClient from "@/components/CopilotPopupClient";
@@ -132,7 +135,14 @@ export default function Home() {
     <SystemOfIntelligence showFreeTierVideo />
     <Solutions/>
     <PlatformFeaturesPage/>
+    <DeeperInsights/>
     <KeyBenefits/>
+    <TrustSecurity/>
+    <section className="py-10 text-center">
+      <Link href="/newsroom/" className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg font-medium hover:shadow-lg transition-shadow">
+        Visit Newsroom
+      </Link>
+    </section>
     <Testimonials />
     <Insights posts={latestBlogPosts}/>
     {/* <Modules/> */}

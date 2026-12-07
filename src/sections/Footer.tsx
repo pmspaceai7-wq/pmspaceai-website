@@ -63,6 +63,7 @@ const companyLinks = [
   { text: "E-Signature Demo", href: "/e-signature-demo/" },
   { text: "Use Cases", href: "/usecases/" },
   { text: "Press & News", href: "/press/" },
+  { text: "Visit Newsroom", href: "/newsroom/" },
   { text: "Newsletter", href: "/construction-newsletter/" },
   { text: "Resellers", href: "/resellers/" },
   { text: "Blogs", href: "/blogs/" },

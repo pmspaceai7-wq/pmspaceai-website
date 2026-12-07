@@ -6,6 +6,7 @@ import { useState } from "react";
 import { pricingPlans, faqs } from "@/sections/dummyData";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle } from "lucide-react";
+import { TrustSecurity } from "@/sections/TrustSecurity";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -133,6 +134,8 @@ export default function EnterprisePage() {
           </motion.div>
         </div>
       </section>
+
+      <TrustSecurity />
 
       {/* Enhanced FAQ Section */}
       <section className="py-20 lg:py-10 relative">
