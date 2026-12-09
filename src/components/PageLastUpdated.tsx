@@ -67,6 +67,13 @@ const explicit: Record<string, string> = {
   "/transform": "July 2026",
   "/locations": "July 2026",
   "/customers/success-stories": "July 2026",
+  "/security": "December 2026",
+  "/deployment-options": "December 2026",
+  "/product-limitations": "December 2026",
+  "/research/ai-visibility-baseline": "December 2026",
+  "/reports/monthly-ai-visibility-scorecard": "December 2026",
+  "/reports/competitor-citations": "December 2026",
+  "/pricing-by-region": "December 2026",
 };
 
 const majorPrefixes = [

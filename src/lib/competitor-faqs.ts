@@ -353,6 +353,141 @@ export const coconstructFAQs: FAQItem[] = [
 ];
 
 // ============================================================================
+// ORACLE ACONEX ALTERNATIVE FAQs (PDF task 41)
+// ============================================================================
+
+export const aconexFAQs: FAQItem[] = [
+  {
+    question: "What is the best Oracle Aconex alternative in 2026?",
+    answer:
+      "Space AI is a modern alternative to Oracle Aconex for teams that want AI document intelligence without heavy implementation. It covers document control, RFIs, submittals and project workflows in one platform, with faster onboarding than a typical enterprise CDE rollout."
+  },
+  {
+    question: "How does Space AI compare to Oracle Aconex on document control?",
+    answer:
+      "Aconex is strong on controlled-document workflows and audit trails for large capital projects. Space AI provides document management with AI-assisted classification, revision comparison and smart search, alongside scheduling, cost and field workflows in the same system."
+  },
+  {
+    question: "Is Space AI cheaper than Oracle Aconex?",
+    answer:
+      "Aconex typically involves per-project or enterprise licensing with a high total cost of ownership. Space AI uses transparent per-user pricing with features included. Exact pricing for both vendors depends on project count, users and contract terms — confirm current figures with each vendor."
+  },
+  {
+    question: "Can I migrate from Oracle Aconex to Space AI?",
+    answer:
+      "Yes. Controlled documents export with revision history, and transmittals and correspondence export to CSV or PDF. Plan a data migration window for active projects and retain audit trails where your compliance requirements demand it."
+  }
+];
+
+// ============================================================================
+// NEWFORMA ALTERNATIVE FAQs (PDF task 44)
+// ============================================================================
+
+export const newformaFAQs: FAQItem[] = [
+  {
+    question: "What is the best Newforma alternative in 2026?",
+    answer:
+      "Space AI is a modern alternative to Newforma for design and project teams that want RFI, submittal and document workflows with AI document intelligence, cloud architecture and full mobile access instead of a desktop-era information management tool."
+  },
+  {
+    question: "How does Space AI compare to Newforma for RFI and submittal tracking?",
+    answer:
+      "Newforma is well known for RFI, submittal and email filing in architecture and engineering practices. Space AI covers the same coordination workflows while adding AI-assisted document processing, real-time project visibility and stronger mobile support for field teams."
+  },
+  {
+    question: "Does Space AI replace Newforma's email filing?",
+    answer:
+      "Space AI organises project correspondence within the platform's document and workflow modules. If your practice depends heavily on automatic email filing into project records, validate that specific workflow during a trial or demo before switching."
+  },
+  {
+    question: "Can I migrate from Newforma to Space AI?",
+    answer:
+      "Yes. RFIs, submittals and action items export to CSV, and email archives transfer as PST or MSG files. Map custom fields before export to avoid data loss and plan a few weeks for a clean information handover."
+  }
+];
+
+// ============================================================================
+// BENTLEY SYNCHRO ALTERNATIVE FAQs (PDF task 43)
+// ============================================================================
+
+export const synchroFAQs: FAQItem[] = [
+  {
+    question: "What is the best Bentley SYNCHRO alternative in 2026?",
+    answer:
+      "Space AI is an alternative to Bentley SYNCHRO for teams that want AI-assisted scheduling and project controls together with documents, cost and field workflows — without the specialist planner training and enterprise price tag of a dedicated 4D tool."
+  },
+  {
+    question: "Does Space AI do 4D scheduling like SYNCHRO?",
+    answer:
+      "SYNCHRO is a specialist 4D scheduling and digital twin platform with best-in-class schedule visualisation. Space AI focuses on intelligent scheduling, AI-assisted planning and predictive delay detection as part of a complete project management platform rather than a dedicated 4D environment."
+  },
+  {
+    question: "Which is better for infrastructure projects, SYNCHRO or Space AI?",
+    answer:
+      "If your team runs complex 4D sequencing on major infrastructure with dedicated planners, SYNCHRO is purpose-built for that. If you need scheduling, documents, cost and field coordination in one system with AI insight, Space AI covers the wider workflow."
+  },
+  {
+    question: "Can I migrate schedules from SYNCHRO to Space AI?",
+    answer:
+      "Yes. Schedules export in standard formats such as XER, MPX or CSV, and models link via IFC for continued coordination. Plan time to rebuild baseline programmes and retain activity codes used for historical reporting."
+  }
+];
+
+// ============================================================================
+// INEIGHT ALTERNATIVE FAQs (PDF task 45)
+// ============================================================================
+
+export const ineightFAQs: FAQItem[] = [
+  {
+    question: "What is the best InEight alternative in 2026?",
+    answer:
+      "Space AI is a modern alternative to InEight for contractors that want cost visibility, document intelligence and predictive scheduling without consultant-led configuration and module-based pricing."
+  },
+  {
+    question: "How does Space AI compare to InEight for project controls?",
+    answer:
+      "InEight is strong in cost, contract and field data capture for mid-size to large contractors. Space AI provides real-time cost visibility, AI document processing, scheduling and field coordination in one platform with a faster path to going live."
+  },
+  {
+    question: "Is Space AI easier to set up than InEight?",
+    answer:
+      "Space AI is designed for fast onboarding without a long configuration project. InEight implementations are typically consultant-dependent and can take weeks. Exact effort depends on your data quality and workflow complexity either way."
+  },
+  {
+    question: "Can I migrate from InEight to Space AI?",
+    answer:
+      "Yes. Cost data, commitments and change orders export to CSV, and documents transfer with workflow state preserved. Plan a migration window for commercial data and rebuild cost codes and structures before cutover."
+  }
+];
+
+// ============================================================================
+// KAHUA ALTERNATIVE FAQs (PDF task 45)
+// ============================================================================
+
+export const kahuaFAQs: FAQItem[] = [
+  {
+    question: "What is the best Kahua alternative in 2026?",
+    answer:
+      "Space AI is an alternative to Kahua for owners, programme managers and contractors that want AI-powered project intelligence, predictive scheduling and document automation alongside a broader integration ecosystem."
+  },
+  {
+    question: "How does Space AI compare to Kahua for capital programmes?",
+    answer:
+      "Kahua is solid for multi-project governance, cost and change control on owner-side programmes. Space AI adds AI document intelligence, predictive insight and field capture, connecting governance with day-to-day execution workflows."
+  },
+  {
+    question: "Does Space AI integrate with more tools than Kahua?",
+    answer:
+      "Space AI provides pre-built Space Connectors, an open REST API and on-premise ERP connectivity via secure tunnels. Validate your specific tool stack against each vendor's current integrations catalogue before deciding."
+  },
+  {
+    question: "Can I migrate from Kahua to Space AI?",
+    answer:
+      "Yes. Cost, change and project data export to CSV, and documents transfer with metadata and revisions. Map cost structures and approval hierarchies first, then plan a portfolio-level migration window."
+  }
+];
+
+// ============================================================================
 // EXPORT ALL FAQs
 // ============================================================================
 
@@ -364,17 +499,25 @@ export const competitorFAQs: CompetitorFAQs = {
   monday: mondayFAQs,
   fieldwire: fieldwireFAQs,
   primavera: primaveraFAQs,
+  "primavera-p6": primaveraFAQs,
   smartsheet: smartsheetFAQs,
   coconstruct: coconstructFAQs,
   wrike: wrikeFAQs,
   clickup: clickupFAQs,
+  aconex: aconexFAQs,
+  newforma: newformaFAQs,
+  synchro: synchroFAQs,
+  ineight: ineightFAQs,
+  kahua: kahuaFAQs,
 };
 
 /**
- * Get FAQs for a specific competitor
+ * Get FAQs for a specific competitor.
+ * Returns an empty array for unknown competitors — never another
+ * competitor's FAQs (misattributed FAQ content is a trust violation).
  */
 export function getCompetitorFAQs(competitor: string): FAQItem[] {
-  return competitorFAQs[competitor.toLowerCase()] || procoreFAQs;
+  return competitorFAQs[competitor.toLowerCase()] ?? [];
 }
 
 /**
