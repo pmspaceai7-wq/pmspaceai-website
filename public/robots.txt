@@ -22,17 +22,40 @@ Allow: /videos/
 User-agent: bingbot
 Allow: /
 
-# AI Crawlers
-User-agent: GPTBot
+# AI search crawlers (answer/search indexing)
+# OAI-SearchBot powers ChatGPT Search — separate from GPTBot (training).
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Training crawlers (decided separately from search indexing)
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 # Host

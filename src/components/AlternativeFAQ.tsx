@@ -18,6 +18,8 @@ interface AlternativeFAQProps {
 export default function AlternativeFAQ({ competitorName, faqs }: AlternativeFAQProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
+  if (faqs.length === 0) return null;
+
   return (
     <section className="container mx-auto px-4 py-12">
       <script

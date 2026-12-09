@@ -15,6 +15,11 @@ import wrike from "./competitors/wrike";
 import clickup from "./competitors/clickup";
 import oracle from "./competitors/oracle";
 import primavera from "./competitors/primavera-p6";
+import aconex from "./competitors/aconex";
+import newforma from "./competitors/newforma";
+import synchro from "./competitors/synchro";
+import ineight from "./competitors/ineight";
+import kahua from "./competitors/kahua";
 
 /** All competitor dossiers, keyed by slug. */
 export const competitorDossiers: Dossier[] = [
@@ -30,6 +35,11 @@ export const competitorDossiers: Dossier[] = [
   clickup,
   oracle,
   primavera,
+  aconex,
+  newforma,
+  synchro,
+  ineight,
+  kahua,
 ];
 
 /** Lookup a single dossier by slug. */
