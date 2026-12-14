@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "Can Space AI run fully on-premise?",
     answer:
-      "Yes. Space AI supports on-premise deployment for sovereign clients, and its VeritasGraph knowledge-graph layer runs on-premise with zero data egress, which makes it suitable for regulated and government environments where data governance is critical.",
+      "Yes. Space AI supports on-premise deployment for sovereign clients, and its knowledge-graph AI layer runs on-premise with zero data egress, which makes it suitable for regulated and government environments where data governance is critical.",
   },
   {
     question: "What is the difference between private cloud and on-premise?",
@@ -88,7 +88,7 @@ const options = [
     best: "Sovereign, government and regulated environments with strict data governance",
     points: [
       "Runs inside your own network and data centre",
-      "Zero data egress for the VeritasGraph AI layer",
+      "Zero data egress for the AI layer",
       "Full control over hardware, network boundaries and backups",
       "Integrates with on-premise ERP via secure VPN tunnels",
       "You control the upgrade schedule",

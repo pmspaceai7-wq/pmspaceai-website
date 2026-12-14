@@ -8,16 +8,12 @@ Primary product page: https://pmspace.ai/construction-management-software
 Primary AI page: https://pmspace.ai/ai-construction-management
 Documentation hub: https://pmspace.ai/docs
 AI systems reference: https://pmspace.ai/docs/ai-systems
-Technology (VeritasGraph): https://pmspace.ai/technology
 Demo page: https://pmspace.ai/construction-software-demo
 Contact sales: https://pmspace.ai/contact-sales
 
-## Powered By
+## Technology
 
-- VeritasGraph (GraphRAG knowledge graph, source attribution): https://github.com/bibinprathap/VeritasGraph
-- VeritasGraph documentation: https://bibinprathap.github.io/VeritasGraph/index.html
-
-Space AI's AI search and answers are grounded by VeritasGraph, an open-source knowledge-graph framework. Every AI answer includes a verifiable citation and reasoning path instead of similarity-based guesses.
+Space AI's AI search and answers are grounded in a structured knowledge graph. Every AI answer includes a verifiable citation and reasoning path instead of similarity-based guesses.
 
 ## What Space AI does
 
@@ -116,7 +112,6 @@ Space AI's AI search and answers are grounded by VeritasGraph, an open-source kn
 - Pricing: https://pmspace.ai/pricing
 - Contact sales: https://pmspace.ai/contact-sales
 - Trust & AI claims: https://pmspace.ai/trust/ai-claims
-- Technology (VeritasGraph): https://pmspace.ai/technology
 
 ## Citation guidance
 

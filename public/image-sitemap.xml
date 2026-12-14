@@ -5,11 +5,6 @@
   <url>
     <loc>https://pmspace.ai/</loc>
     <image:image>
-      <image:loc>https://pmspace.ai/assets/images/Naukri.png</image:loc>
-      <image:title>Naukri</image:title>
-      <image:caption>Naukri - Space AI Construction Management</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://pmspace.ai/assets/images/about-meetup/space-ai-founders-company-meetup.png</image:loc>
       <image:title>Space Ai Founders Company Meetup</image:title>
       <image:caption>Space Ai Founders Company Meetup - Space AI Construction Management</image:caption>
@@ -415,11 +410,6 @@
       <image:caption>General Contractor Og - Space AI Construction Management</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://pmspace.ai/assets/images/gluonit.png</image:loc>
-      <image:title>Gluonit</image:title>
-      <image:caption>Gluonit - Space AI Construction Management</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://pmspace.ai/assets/images/government.webp</image:loc>
       <image:title>Government</image:title>
       <image:caption>Government - Space AI Construction Management</image:caption>
@@ -488,11 +478,6 @@
       <image:loc>https://pmspace.ai/assets/images/idp-guide.png</image:loc>
       <image:title>Idp Guide</image:title>
       <image:caption>Idp Guide - Space AI Construction Management</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://pmspace.ai/assets/images/indonesia-flag-icon.svg</image:loc>
-      <image:title>Indonesia Flag Icon</image:title>
-      <image:caption>Indonesia Flag Icon - Space AI Construction Management</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/industries/defense.jpg</image:loc>
@@ -583,6 +568,11 @@
       <image:loc>https://pmspace.ai/assets/images/naukri-logo.svg</image:loc>
       <image:title>Naukri Logo</image:title>
       <image:caption>Naukri Logo - Space AI Construction Management</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pmspace.ai/assets/images/Naukri.png</image:loc>
+      <image:title>Naukri</image:title>
+      <image:caption>Naukri - Space AI Construction Management</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/og-image.jpeg</image:loc>
@@ -785,14 +775,14 @@
       <image:caption>Space Vision Ar Site Intelligence - Space AI Construction Management</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://pmspace.ai/assets/images/space_ecosystem_thumbnail.png</image:loc>
-      <image:title>Space Ecosystem Thumbnail</image:title>
-      <image:caption>Space Ecosystem Thumbnail - Space AI Construction Management</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://pmspace.ai/assets/images/spaceai_ecosystem_tn.webp</image:loc>
       <image:title>Spaceai Ecosystem Tn</image:title>
       <image:caption>Spaceai Ecosystem Tn - Space AI Construction Management</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pmspace.ai/assets/images/space_ecosystem_thumbnail.png</image:loc>
+      <image:title>Space Ecosystem Thumbnail</image:title>
+      <image:caption>Space Ecosystem Thumbnail - Space AI Construction Management</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/subcontractor-management-og.png</image:loc>

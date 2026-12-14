@@ -120,6 +120,14 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // ── Retired free tools ───────────────────────────────────────────────
+      { source: "/tools/cad-pdf-extractor", destination: "/free-tools", permanent: true },
+      { source: "/tools/cad-pdf-extractor/", destination: "/free-tools/", permanent: true },
+
+      // ── Removed pages ─────────────────────────────────────────────────────
+      { source: "/technology", destination: "/trust/ai-claims", permanent: true },
+      { source: "/technology/", destination: "/trust/ai-claims/", permanent: true },
+
       // ── Legacy /alternative → /alternatives ──────────────────────────────
       { source: "/alternative", destination: "/alternatives", permanent: true },
       { source: "/alternative/asite", destination: "/alternatives/asite-alternative", permanent: true },

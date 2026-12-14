@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Image from "next/image";
 import {
   Globe,
   Handshake,
@@ -15,31 +14,6 @@ import {
   ArrowRight,
   CheckCircle,
 } from "lucide-react";
-
-// Define the interface for a Reseller
-interface Reseller {
-  id: string;
-  name: string;
-  country: string;
-  countryFlag: string;
-  logoSrc: string;
-  address: string;
-  website: string;
-}
-
-// Reseller data — GLUON IT remains our featured Indonesia partner
-const resellersData: Reseller[] = [
-  {
-    id: "gluon-it",
-    name: "GLUON IT Software House",
-    country: "Indonesia",
-    countryFlag: "/assets/images/indonesia-flag-icon.svg",
-    logoSrc: "/assets/images/gluonit.png",
-    address:
-      "Jl Raya Cicalengka Timur Kp Cikarmajaya RT 01 RW 11 Ds. Margaasih Kecamatan Cicalengka, Kab Bandung Jawa Barat 40395",
-    website: "https://gluon-it.com",
-  },
-];
 
 const partnerBenefits = [
   {
@@ -251,70 +225,6 @@ const ResellersPage = () => {
             invest in partner enablement and co-selling motions that set both parties up for
             long-term success.
           </p>
-        </motion.div>
-
-        {/* Featured Partner */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-20"
-        >
-          <h2 className="text-2xl md:text-3xl font-bold mb-4 text-center">Featured Partner</h2>
-          <p className="text-white/60 text-center mb-8 max-w-2xl mx-auto">
-            GLUON IT Software House is our authorized partner in Indonesia, helping local
-            contractors and developers discover, implement, and succeed with Space AI.
-          </p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {resellersData.map((reseller) => (
-              <Link
-                key={reseller.id}
-                href={reseller.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="relative h-full flex flex-col bg-black/30 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden p-8 transition-all duration-300 hover:border-white/20 hover:-translate-y-1 cursor-pointer"
-              >
-                <div className="flex items-center mb-6">
-                  {reseller.logoSrc && (
-                    <Image
-                      src={reseller.logoSrc}
-                      alt={`${reseller.name} Logo`}
-                      width={96}
-                      height={96}
-                      className="rounded-lg mr-6 object-contain"
-                    />
-                  )}
-                  <div>
-                    <h3 className="text-2xl font-semibold text-white">{reseller.name}</h3>
-                    <div className="flex items-center mt-2">
-                      <Image
-                        src={reseller.countryFlag}
-                        alt={`${reseller.country} Flag`}
-                        width={24}
-                        height={24}
-                        className="mr-2"
-                      />
-                      <p className="text-white/60 text-base font-light">{reseller.country}</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex-grow">
-                  <p className="text-white/70 text-sm font-light mb-4">
-                    <strong className="block text-white/90 mb-1">Address:</strong>
-                    {reseller.address}
-                  </p>
-                </div>
-
-                <div className="mt-auto">
-                  <span className="text-teal-400 font-medium text-sm inline-flex items-center gap-1">
-                    Visit Website <ArrowRight className="w-4 h-4" />
-                  </span>
-                </div>
-              </Link>
-            ))}
-          </div>
         </motion.div>
 
         {/* CTA */}

@@ -84,7 +84,6 @@ const FILENAME_PAGE_MAP = {
   'grayscale_transparent_nobuffer':               '/',
   'print':                                        '/',
   'print_transparent':                            '/',
-  'gluonit':                                      '/',
   'herolizit':                                    '/',
   'welcometospaceai':                             '/',
   'workspace':                                    '/',

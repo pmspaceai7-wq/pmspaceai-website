@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 import type { DocPage } from "@/lib/docs";
 
 export default function DocDetailPage({ page }: { page: DocPage }) {
@@ -94,8 +93,6 @@ export default function DocDetailPage({ page }: { page: DocPage }) {
             ))}
           </div>
         </section>
-
-        <VeritasGraphAttribution className="mt-14" />
       </div>
     </main>
   );

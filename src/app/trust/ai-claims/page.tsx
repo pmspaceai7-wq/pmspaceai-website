@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FAQSchema } from "@/components/SEOSchemas";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 
 export const metadata: Metadata = {
   title: "AI Claims and Trust | Space AI",
@@ -33,12 +32,12 @@ const faqs = [
   {
     question: "How does Space AI ensure AI answers are accurate?",
     answer:
-      "Space AI is powered by VeritasGraph, an open-source GraphRAG knowledge-graph framework. Instead of guessing from similarity, VeritasGraph reasons over a structured knowledge graph and returns every answer with a verifiable citation and reasoning path — so you can trust the source of every result.",
+      "Space AI grounds every answer in a structured knowledge graph. Instead of guessing from similarity, it reasons over connected project data and returns every answer with a verifiable citation and reasoning path — so you can trust the source of every result.",
   },
   {
     question: "Can I trace where an AI answer comes from?",
     answer:
-      "Yes. Every AI answer in Space AI includes a verifiable citation and reasoning path powered by VeritasGraph. Each claim links back to its source document, so you can independently verify the accuracy of any response.",
+      "Yes. Every AI answer in Space AI includes a verifiable citation and reasoning path. Each claim links back to its source document, so you can independently verify the accuracy of any response.",
   },
   {
     question: "Why have a trust page?",
@@ -92,8 +91,8 @@ export default function AIClaimsTrustPage() {
             <Link href="/docs/how-space-ai-works/" className="hover:text-white">
               How Space AI Works
             </Link>
-            <Link href="/technology/" className="hover:text-white">
-              Powered by VeritasGraph — How It Works
+            <Link href="/deployment-options/" className="hover:text-white">
+              Deployment Options
             </Link>
             <Link href="/docs/workflows/" className="hover:text-white">
               Workflow Documentation
@@ -107,15 +106,16 @@ export default function AIClaimsTrustPage() {
           </div>
         </section>
 
-        <VeritasGraphAttribution
-          className="mt-10 rounded-3xl"
-          title="Powered by VeritasGraph — Verifiable AI with Source Attribution"
-          badges={[
-            "Source attribution on every answer",
-            "Knowledge graph multi-hop reasoning",
-            "Runs on-prem / 100% local",
-          ]}
-        />
+        <section className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-7">
+          <h2 className="text-2xl font-semibold">
+            Verifiable AI with source attribution
+          </h2>
+          <ul className="mt-4 space-y-3 text-white/75">
+            <li>Source attribution on every answer</li>
+            <li>Knowledge graph multi-hop reasoning</li>
+            <li>Runs on-prem / 100% local</li>
+          </ul>
+        </section>
       </div>
     </main>
   );
