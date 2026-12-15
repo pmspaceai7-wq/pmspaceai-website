@@ -3,7 +3,6 @@
 import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import BlogDetailClient from '@/components/BlogDetailClient';
-import VeritasGraphAttribution from '@/components/VeritasGraphAttribution';
 import { getBlogPostBySlug, getAllBlogPosts } from '@/lib/blogs';
 
 const SITE_URL = 'https://pmspace.ai';
@@ -115,13 +114,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   return (
     <>
       <BlogDetailClient post={post} prevPost={prevPost} nextPost={nextPost} />
-
-      {/* VeritasGraph attribution section */}
-      <section className="bg-black text-white py-12">
-        <div className="container mx-auto max-w-5xl px-4">
-          <VeritasGraphAttribution />
-        </div>
-      </section>
     </>
   );
 }

@@ -37,15 +37,11 @@ lines.push("");
 lines.push("Space AI is an AI-powered construction management platform focused on predictive project controls, scheduling, cost visibility, document workflows, and connected construction operations.");
 lines.push("");
 lines.push("Primary domain: https://pmspace.ai");
-lines.push("Technology page (VeritasGraph): https://pmspace.ai/technology");
 lines.push("");
 
-lines.push("## Powered By");
+lines.push("## Technology");
 lines.push("");
-lines.push("- VeritasGraph (GraphRAG knowledge graph, source attribution): https://github.com/bibinprathap/VeritasGraph");
-lines.push("- VeritasGraph documentation: https://bibinprathap.github.io/VeritasGraph/index.html");
-lines.push("");
-lines.push("Space AI's AI search and answers are grounded by VeritasGraph, an open-source knowledge-graph framework. Instead of guessing from similarity, VeritasGraph reasons over a structured knowledge graph and returns every answer with a verifiable citation and reasoning path.");
+lines.push("Space AI's AI search and answers are grounded in a structured knowledge graph. Instead of guessing from similarity, Space AI reasons over a structured knowledge graph and returns every answer with a verifiable citation and reasoning path.");
 lines.push("");
 
 lines.push("## Main personas");

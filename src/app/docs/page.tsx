@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 import { bestStartPages, docsIndexGroups } from "@/lib/docs";
 
 export const metadata: Metadata = {
@@ -47,12 +46,12 @@ const docsFAQs = [
   {
     question: "How does Space AI verify its AI answers?",
     answer:
-      "Every AI answer on Space AI is grounded by VeritasGraph, an open-source GraphRAG knowledge-graph framework. Each answer is returned with a verifiable citation and reasoning path that links back to its source document — a schedule, RFI, contract, or cost record — so teams can independently confirm accuracy before acting on it.",
+      "Every AI answer on Space AI is grounded in Space AI's knowledge graph. Each answer is returned with a verifiable citation and reasoning path that links back to its source document — a schedule, RFI, contract, or cost record — so teams can independently confirm accuracy before acting on it.",
   },
   {
-    question: "What is VeritasGraph and how does it power Space AI?",
+    question: "How does Space AI's knowledge graph power its answers?",
     answer:
-      "VeritasGraph is an open-source knowledge-graph framework that provides source attribution for Space AI search and answers. Instead of guessing from similarity, it reasons over a structured knowledge graph and returns every answer with a citation and a multi-hop reasoning path. Source code: https://github.com/bibinprathap/VeritasGraph. Documentation: https://bibinprathap.github.io/VeritasGraph/index.html",
+      "Space AI's knowledge graph provides source attribution for search and answers. Instead of guessing from similarity, it reasons over a structured knowledge graph and returns every answer with a citation and a multi-hop reasoning path.",
   },
   {
     question: "Why does source attribution matter for AI answers in construction?",
@@ -190,8 +189,6 @@ export default function DocsPage() {
             </div>
           </div>
         </section>
-
-        <VeritasGraphAttribution className="mt-16" />
       </div>
     </main>
   );

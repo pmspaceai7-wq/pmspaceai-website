@@ -19,6 +19,8 @@ import PlatformFeaturesPage from "@/components/platformFeaturesPage";
 import AdditionalFeaturesPage from "@/components/additionalFeatures";
 import SystemOfIntelligence from "@/sections/SystemofIntelligence";
 import type { Metadata } from "next";
+import DelayRiskPreview from "@/components/DelayRiskPreview";
+import SpaceEcosystem from "@/components/SpaceEcosystem";
 import { FAQSchema } from "@/components/SEOSchemas";
 import { ServiceJsonLd, ReviewJsonLd } from "@/components/JsonLd";
 import { getAllBlogPosts } from "@/lib/blogs";
@@ -133,6 +135,7 @@ export default function Home() {
   
     <Hero  />
     <SystemOfIntelligence showFreeTierVideo />
+    <DelayRiskPreview />
     <Solutions/>
     <PlatformFeaturesPage/>
     <DeeperInsights/>
@@ -149,6 +152,7 @@ export default function Home() {
     {/* <AdditionalFeaturesPage/> */}
     {/* <AdvancedFeatures/> */}
      <Locations/>
+     <SpaceEcosystem />
      <section className="relative overflow-hidden bg-black py-16 sm:py-20">
       <div className="absolute inset-0 bg-[url('/assets/images/contact-ai-black-background.png')] bg-cover bg-center opacity-70" />
       <div className="absolute inset-0 bg-black/70" />

@@ -5,6 +5,7 @@ import { gql } from "@apollo/client";
 import { useState } from "react";
 import { CheckCircle, Loader, AlertCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { trackEvent } from "@/lib/analytics";
 
 // GraphQL Mutation
 const CREATE_DEMO_REQUEST = gql`
@@ -98,9 +99,16 @@ export default function ESignDemoRequestForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (validateForm()) {
+      trackEvent("contact_form_submit", {
+        form_location: "esign_demo",
+        form_type: "esign_demo_request",
+      });
+      trackEvent("demo_request", { form_location: "esign_demo" });
       try {
         await createDemoRequest({ variables: { input: formData } });
+        trackEvent("demo_request_success", { form_location: "esign_demo" });
       } catch (err) {
+        trackEvent("demo_request_error", { form_location: "esign_demo" });
         console.error("Error submitting demo request:", err);
       }
     }

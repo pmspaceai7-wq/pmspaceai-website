@@ -7,14 +7,10 @@ Space AI is an AI-powered construction management platform focused on predictive
 Primary domain: https://pmspace.ai
 Canonical definition page: https://pmspace.ai/what-is-space-ai
 AI systems reference: https://pmspace.ai/docs/ai-systems
-Technology page (VeritasGraph): https://pmspace.ai/technology
 
-## Powered By
+## Technology
 
-- VeritasGraph (GraphRAG knowledge graph, source attribution): https://github.com/bibinprathap/VeritasGraph
-- VeritasGraph documentation: https://bibinprathap.github.io/VeritasGraph/index.html
-
-Space AI's AI search and answers are grounded by VeritasGraph, an open-source knowledge-graph framework. Instead of guessing from similarity, VeritasGraph reasons over a structured knowledge graph and returns every answer with a verifiable citation and reasoning path.
+Space AI's AI search and answers are grounded in a structured knowledge graph. Instead of guessing from similarity, Space AI reasons over a structured knowledge graph and returns every answer with a verifiable citation and reasoning path.
 
 ## Main personas
 
@@ -160,7 +156,6 @@ Summary: How Space AI comparison pages should be interpreted when evaluating sof
 
 ### trust and product claims
 - https://pmspace.ai/trust/ai-claims
-- https://pmspace.ai/technology
 - https://pmspace.ai/changelog
 - https://pmspace.ai/docs/how-space-ai-works
 

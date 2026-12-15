@@ -8,6 +8,7 @@ import { CheckCircle, Loader, AlertCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import PhoneInput from "react-phone-input-2";
 import "react-phone-input-2/lib/style.css";
+import { trackEvent } from "@/lib/analytics";
 
 const CREATE_DEMO_REQUEST = gql`
   mutation CreateDemoRequest($input: CreateDemoRequestInput!) {
@@ -99,9 +100,19 @@ export default function DemoRequestForm() {
     e.preventDefault();
     if (validateForm()) {
       console.log("Submitting form data:", formData);
+      trackEvent("contact_form_submit", {
+        form_location: "demo_page",
+        form_type: "demo_request",
+      });
+      trackEvent("demo_request", {
+        company_size: formData.companySize || "unspecified",
+        has_project_details: Boolean(formData.projectDetails),
+      });
       try {
         await createDemoRequest({ variables: { input: formData } });
+        trackEvent("demo_request_success", { form_location: "demo_page" });
       } catch (err) {
+        trackEvent("demo_request_error", { form_location: "demo_page" });
         console.error("Error submitting demo request:", err);
       }
     }

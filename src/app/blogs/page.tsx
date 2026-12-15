@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import { getAllBlogPosts } from "@/lib/blogs";
 import BlogsPage from "./BlogPage";
 import Link from "next/link";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 
 // Generate metadata on the server
 export const metadata: Metadata = {
@@ -37,13 +36,6 @@ export default async function Page() {
   return (
     <>
       <BlogsPage blogPosts={blogPosts} />
-
-      {/* VeritasGraph attribution section */}
-      <section className="bg-black text-white py-12">
-        <div className="container mx-auto max-w-5xl px-4">
-          <VeritasGraphAttribution />
-        </div>
-      </section>
 
       <nav aria-label="Featured blog links" className="bg-black text-white pb-10">
         <div className="container mx-auto px-4 text-sm flex flex-wrap gap-3">
