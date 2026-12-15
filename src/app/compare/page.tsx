@@ -32,6 +32,7 @@ export default function Page() {
       <nav aria-label="Comparison related links" className="bg-black text-white pb-10">
         <div className="container mx-auto px-4 text-sm flex flex-wrap gap-3">
           <Link href="/compare/construction-software-comparison/" className="text-white/80 hover:text-white underline">Construction Software Comparison</Link>
+          <Link href="/compare/space-ai-vs-generic-task-trackers/" className="text-white/80 hover:text-white underline">vs Generic Task Trackers</Link>
           <Link href="/alternatives/" className="text-white/80 hover:text-white underline">Alternatives</Link>
           <Link href="/pricing/" className="text-white/80 hover:text-white underline">Pricing</Link>
         </div>

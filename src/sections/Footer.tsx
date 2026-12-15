@@ -3,7 +3,6 @@ import { Grid3x3, Phone } from "lucide-react";
 import Link from "next/link";
 import { socialPlatforms } from "@/lib/socialPlatforms";
 import { contactNumbers } from "@/lib/contactNumbers";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 
 const solutionLinks = [
   { text: "Innovative Solutions", href: "/solutions/innovative-solutions/" },
@@ -438,9 +437,6 @@ export const Footer = () => {
             </ul>
           </div>
         </div>
-
-        {/* Grounded by VeritasGraph */}
-        <VeritasGraphAttribution variant="footer" />
 
         {/* Legal section */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">

@@ -120,6 +120,10 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // ── Removed pages ─────────────────────────────────────────────────────
+      { source: "/technology", destination: "/trust/ai-claims", permanent: true },
+      { source: "/technology/", destination: "/trust/ai-claims/", permanent: true },
+
       // ── Legacy /alternative → /alternatives ──────────────────────────────
       { source: "/alternative", destination: "/alternatives", permanent: true },
       { source: "/alternative/asite", destination: "/alternatives/asite-alternative", permanent: true },
@@ -448,12 +452,12 @@ const nextConfig = {
       { source: "/guides/intelligent-document-processing", destination: "/guides/idp", permanent: true },
 
       // ── Strip tracking/referral query parameters ──────────────────────────
-      { source: "/:path*", has: [{ type: "query", key: "ref" }], destination: "/:path*", permanent: true },
-      { source: "/:path*", has: [{ type: "query", key: "utm_source" }], destination: "/:path*", permanent: true },
-      { source: "/:path*", has: [{ type: "query", key: "utm_medium" }], destination: "/:path*", permanent: true },
-      { source: "/:path*", has: [{ type: "query", key: "utm_campaign" }], destination: "/:path*", permanent: true },
-      { source: "/:path*", has: [{ type: "query", key: "utm_content" }], destination: "/:path*", permanent: true },
-      { source: "/:path*", has: [{ type: "query", key: "utm_term" }], destination: "/:path*", permanent: true },
+      // MOVED to src/middleware.ts: these `/:path*` query rules combined with
+      // `trailingSlash: true` created an infinite 308 redirect loop for every
+      // UTM-tagged URL (e.g. /pricing/?utm_source=x <-> /pricing?utm_source=x),
+      // which broke campaign attribution entirely. Middleware now strips
+      // utm_* / ref in one hop AND saves them to the `pmspace_utm` cookie so
+      // conversion events keep their attribution (see src/lib/analytics.ts).
 
       // ── 410 Gone: Permanently Deleted Pages (No Longer Available) ─
       // IMPORTANT: These are pages that were deleted and are NOT dynamically generated.

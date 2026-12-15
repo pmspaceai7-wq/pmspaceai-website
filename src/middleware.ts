@@ -62,9 +62,34 @@ export function middleware(request: NextRequest) {
   }
 
   const hasUtm = UTM_PARAMS.some((p) => searchParams.has(p));
-  if (hasUtm) {
-    UTM_PARAMS.forEach((p) => searchParams.delete(p));
-    shouldRedirect = true;
+  const hasRef = searchParams.has("ref");
+  if (hasUtm || hasRef) {
+    // Preserve attribution before stripping: store UTM/ref params in a 1st-party
+    // cookie (90 days) so src/lib/analytics.ts can attach them to conversion
+    // events (cta_demo_click, contact_form_submit, demo_request, ...).
+    // NOTE: next.config.mjs query-stripping rules were removed because they run
+    // BEFORE middleware and looped forever with `trailingSlash: true`.
+    const utm: Record<string, string> = {};
+    UTM_PARAMS.forEach((p) => {
+      const value = searchParams.get(p);
+      if (value) utm[p] = value.slice(0, 128);
+      searchParams.delete(p);
+    });
+    const ref = searchParams.get("ref");
+    if (ref) {
+      utm.ref = ref.slice(0, 128);
+      searchParams.delete("ref");
+    }
+    const response = NextResponse.redirect(url, { status: 301 });
+    if (Object.keys(utm).length > 0) {
+      response.cookies.set("pmspace_utm", JSON.stringify(utm), {
+        path: "/",
+        maxAge: 60 * 60 * 24 * 90,
+        sameSite: "lax",
+        secure: !isLocalHost,
+      });
+    }
+    return response;
   }
 
   // Leave trailing-slash normalization to Next.js so it does not conflict with

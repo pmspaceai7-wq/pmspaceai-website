@@ -121,7 +121,7 @@ function toEntry(route: string, priority: number): MetadataRoute.Sitemap[number]
 export default function sitemap(): MetadataRoute.Sitemap {
   const redirectMatchers = getRedirectSourceMatchers();
 
-  // 1. Static pages (auto-discovered; includes /technology)
+  // 1. Static pages (auto-discovered)
   const staticRoutes = discoverStaticPages()
     .filter((route) => !EXCLUDED_PATHS.has(route))
     .filter((route) => !isRedirectSource(route, redirectMatchers));

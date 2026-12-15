@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useMutation } from "@apollo/client/react";
 import { gql } from "@apollo/client";
+import { trackEvent } from "@/lib/analytics";
 import { CheckCircle, ExternalLink, Loader } from "lucide-react";
 
 // Use the DemoRequest mutation from your backend
@@ -129,9 +130,22 @@ const ContactForm = ({ enableCopilot = false }: { enableCopilot?: boolean }) => 
       formType: "contact",
     };
 
+    trackEvent("contact_form_submit", {
+      form_location: "home_contact",
+      form_type: "contact",
+    });
+
     try {
       await createDemoRequest({ variables: { input: mutationInput } });
+      trackEvent("contact_form_success", {
+        form_location: "home_contact",
+        form_type: "contact",
+      });
     } catch (err) {
+      trackEvent("contact_form_error", {
+        form_location: "home_contact",
+        form_type: "contact",
+      });
       console.error("Error submitting contact/demo request:", err);
     }
   };

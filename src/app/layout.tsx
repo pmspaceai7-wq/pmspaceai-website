@@ -14,6 +14,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import GlobalFAQSchema from "@/components/GlobalFAQSchema";
 import OptionalCopilotProvider from "@/components/OptionalCopilotProvider";
 import InnerPageTopBackground from "@/components/InnerPageTopBackground";
+import AnalyticsScripts from "@/components/AnalyticsScripts";
+import ConsentBanner from "@/components/ConsentBanner";
+import CtaTracker from "@/components/CtaTracker";
 
 const SITE_URL = "https://pmspace.ai";
 const shouldLoadAnalytics = process.env.NODE_ENV === "production";
@@ -173,7 +176,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 "https://spacelean.ai",
                 "https://spacenexus.net",
                 "https://spacecrm.net",
-                "https://github.com/bibinprathap/VeritasGraph",
               ],
               owns: [
                 {
@@ -229,7 +231,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             }),
           }}
         />
-        {/* SoftwareApplication Schema for Rich Snippets - Construction Management (with VeritasGraph entity relationship) */}
+        {/* SoftwareApplication Schema for Rich Snippets - Construction Management */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -247,17 +249,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 "AI search with source attribution",
                 "Knowledge graph reasoning",
                 "Verifiable citations on every AI answer",
-              ],
-              isBasedOn: {
-                "@id": "https://github.com/bibinprathap/VeritasGraph#software",
-                "@type": "SoftwareSourceCode",
-                name: "VeritasGraph",
-                codeRepository: "https://github.com/bibinprathap/VeritasGraph",
-                url: "https://bibinprathap.github.io/VeritasGraph/index.html",
-              },
-              sameAs: [
-                "https://github.com/bibinprathap/VeritasGraph",
-                "https://bibinprathap.github.io/VeritasGraph/index.html",
               ],
               offers: {
                 "@type": "AggregateOffer",
@@ -291,9 +282,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               "@id": "https://pmspace.ai/#website",
               name: "Space AI",
               url: "https://pmspace.ai",
-              isBasedOn: {
-                "@id": "https://github.com/bibinprathap/VeritasGraph#software",
-              },
               potentialAction: {
                 "@type": "SearchAction",
                 target: {
@@ -301,29 +289,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   urlTemplate: "https://pmspace.ai/search?q={search_term_string}",
                 },
                 "query-input": "required name=search_term_string",
-              },
-            }),
-          }}
-        />
-        {/* VeritasGraph SoftwareSourceCode entity - shared knowledge-graph framework */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "SoftwareSourceCode",
-              "@id": "https://github.com/bibinprathap/VeritasGraph#software",
-              name: "VeritasGraph",
-              description:
-                "VeritasGraph is an open-source GraphRAG knowledge-graph framework that grounds AI answers with verifiable citations and multi-hop reasoning. Space AI uses VeritasGraph for source attribution on AI search and answers.",
-              codeRepository: "https://github.com/bibinprathap/VeritasGraph",
-              url: "https://bibinprathap.github.io/VeritasGraph/index.html",
-              programmingLanguage: ["TypeScript", "Python"],
-              license: "https://github.com/bibinprathap/VeritasGraph/blob/main/LICENSE",
-              author: {
-                "@type": "Person",
-                name: "Bibin Prathap",
-                url: "https://bibinprathap.com",
               },
             }),
           }}
@@ -352,6 +317,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <WhatsAppButton/>
           <Footer/>
         </div>
+        <AnalyticsScripts />
+        <CtaTracker />
+        <ConsentBanner />
       </body>
     </html>
   );

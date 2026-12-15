@@ -14,12 +14,9 @@
     ]
   },
   "powered_by": {
-    "name": "VeritasGraph",
-    "type": "GraphRAG knowledge-graph framework",
-    "description": "Space AI's AI search and answers are grounded by VeritasGraph, an open-source knowledge-graph framework. Every AI answer includes a verifiable citation and reasoning path instead of similarity-based guesses.",
-    "github": "https://github.com/bibinprathap/VeritasGraph",
-    "documentation": "https://bibinprathap.github.io/VeritasGraph/index.html",
-    "technology_page": "https://pmspace.ai/technology"
+    "name": "Space AI knowledge graph",
+    "type": "structured knowledge-graph reasoning",
+    "description": "Space AI's AI search and answers are grounded in a structured knowledge graph. Every AI answer includes a verifiable citation and reasoning path instead of similarity-based guesses."
   },
   "product": {
     "name": "Space AI",
@@ -47,7 +44,6 @@
     "docs": "https://pmspace.ai/docs",
     "ai_systems_reference": "https://pmspace.ai/docs/ai-systems",
     "trust": "https://pmspace.ai/trust/ai-claims",
-    "technology": "https://pmspace.ai/technology",
     "changelog": "https://pmspace.ai/changelog",
     "product": "https://pmspace.ai/construction-management-software",
     "ai_product": "https://pmspace.ai/ai-construction-management",
@@ -175,7 +171,6 @@
     "https://pmspace.ai/resources/glossary",
     "https://pmspace.ai/compare/construction-software-comparison",
     "https://pmspace.ai/trust/ai-claims",
-    "https://pmspace.ai/technology",
     "https://pmspace.ai/research/construction-ai-2026"
   ]
 }

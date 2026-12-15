@@ -5,6 +5,7 @@
 import { useState, useEffect } from "react";
 import { CheckCircle, Loader, AlertCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { trackEvent } from "@/lib/analytics";
 
 // Placeholder data for simulating query parameters (since useSearchParams is removed)
 const mockSearchParams = {
@@ -127,14 +128,20 @@ export default function ContactSalesPage() {
     if (validateForm()) {
       setLoading(true);
       setError(null);
+      trackEvent("contact_form_submit", {
+        form_location: "contact_sales",
+        form_type: "contact_sales",
+      });
       // Simulate API call delay
       try {
         await new Promise(resolve => setTimeout(resolve, 1500));
         // Simulate successful data submission
         console.log("Submitting form data:", formData);
+        trackEvent("contact_form_success", { form_location: "contact_sales" });
         setIsSuccess(true);
       } catch (err) {
         // Simulate API error
+        trackEvent("contact_form_error", { form_location: "contact_sales" });
         setError(new Error("Form submission failed. Please check your network."));
         setIsSuccess(false);
       } finally {

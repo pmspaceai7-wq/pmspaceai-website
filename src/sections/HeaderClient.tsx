@@ -14,6 +14,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { trackEvent } from "@/lib/analytics";
 import { contactNumbers } from "@/lib/contactNumbers";
 import { roleSolutions } from "@/lib/roleSolutions";
 
@@ -789,15 +790,15 @@ export const Header = () => {
 
               <div className="flex items-center gap-2">
                 <motion.div className="hidden lg:flex" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                  <Button noGlow>Try it now free</Button>
+                  <Button noGlow onClick={() => { trackEvent("signup_start", { location: "header_desktop" }); router.push("/try-it-now/"); }}>Try it now free</Button>
                 </motion.div>
 
                 <motion.div className="hidden lg:flex" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                  <Button noGlow onClick={() => router.push("/construction-software-demo/")}>Request a Demo</Button>
+                  <Button noGlow onClick={() => { trackEvent("cta_demo_click", { location: "header_desktop" }); router.push("/construction-software-demo/"); }}>Request a Demo</Button>
                 </motion.div>
 
                 <motion.div className="lg:hidden" whileTap={{ scale: 0.95 }}>
-                  <Button noGlow onClick={() => router.push("/construction-software-demo/")} className="whitespace-nowrap px-3 py-2">
+                  <Button noGlow onClick={() => { trackEvent("cta_demo_click", { location: "header_mobile" }); router.push("/construction-software-demo/"); }} className="whitespace-nowrap px-3 py-2">
                     Request a Demo
                   </Button>
                 </motion.div>
@@ -1035,8 +1036,8 @@ export const Header = () => {
 
                 <motion.div className="mt-6 pt-6 border-t border-white/10" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }}>
                   <div className="flex flex-col gap-4">
-                    <Button noGlow>Try it now free</Button>
-                    <Button noGlow onClick={() => { router.push("/construction-software-demo/"); setIsMenuOpen(false); }}>
+                    <Button noGlow onClick={() => { trackEvent("signup_start", { location: "header_mobile_menu" }); router.push("/try-it-now/"); setIsMenuOpen(false); }}>Try it now free</Button>
+                    <Button noGlow onClick={() => { trackEvent("cta_demo_click", { location: "header_mobile_menu" }); router.push("/construction-software-demo/"); setIsMenuOpen(false); }}>
                       Request a Demo
                     </Button>
                   </div>
@@ -1069,7 +1070,7 @@ export const Header = () => {
                 <Button
                   noGlow
                   className="flex-1"
-                  onClick={() => { router.push("/construction-software-demo/"); setIsMenuOpen(false); }}
+                  onClick={() => { trackEvent("cta_demo_click", { location: "header_sticky_mobile" }); router.push("/construction-software-demo/"); setIsMenuOpen(false); }}
                 >
                   Request a Demo
                 </Button>

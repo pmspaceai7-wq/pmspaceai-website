@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { HelpCircle, Sparkles } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
-import VeritasGraphAttribution from "@/components/VeritasGraphAttribution";
 import { faqs as existingFaqs } from "@/sections/dummyData";
 
 const docFaqs = [
@@ -27,37 +26,37 @@ const docFaqs = [
     id: "doc-4",
     question: "How is Space AI different from existing construction-tech or AI tools?",
     answer:
-      "Many construction tools are document repositories with search added on top. Space AI is built AI-first with an integrated workflow and forms builder, RAG-agent task automation, BIM integration, multi-tenant SaaS, and on-premise deployment for sovereign clients. Its VeritasGraph engine gives source-traceable answers, helping solve the black-box trust problem for government and enterprise users.",
+      "Many construction tools are document repositories with search added on top. Space AI is built AI-first with an integrated workflow and forms builder, RAG-agent task automation, BIM integration, multi-tenant SaaS, and on-premise deployment for sovereign clients. Its knowledge-graph engine gives source-traceable answers, helping solve the black-box trust problem for government and enterprise users.",
   },
   {
     id: "doc-5",
     question: "What is Space AI's view on responsible and ethical AI?",
     answer:
-      "Responsible AI is central to Space AI's design. The platform is built around sovereign deployment, on-premise options, and source-traceable answers aligned with Australia's AI Ethics Principles and the CSIRO framework. VeritasGraph allows every AI answer to be traced back to its source, making AI more trustworthy for public-sector and regulated environments.",
+      "Responsible AI is central to Space AI's design. The platform is built around sovereign deployment, on-premise options, and source-traceable answers aligned with Australia's AI Ethics Principles and the CSIRO framework. Source attribution allows every AI answer to be traced back to its source, making AI more trustworthy for public-sector and regulated environments.",
   },
   {
     id: "doc-6",
     question: "How does Space AI verify that its AI answers are accurate?",
     answer:
-      "Space AI verifies AI answers through source attribution. Every AI-generated answer is grounded by **VeritasGraph**, an open-source GraphRAG knowledge-graph framework, and is returned with a verifiable citation and reasoning path. Each claim links back to the source document — such as a schedule, RFI, contract, or cost record — so teams can independently confirm accuracy before acting on it.",
+      "Space AI verifies AI answers through source attribution. Every AI-generated answer is grounded in Space AI's knowledge graph, and is returned with a verifiable citation and reasoning path. Each claim links back to the source document — such as a schedule, RFI, contract, or cost record — so teams can independently confirm accuracy before acting on it.",
   },
   {
     id: "doc-7",
-    question: "What is VeritasGraph and why does Space AI use it?",
+    question: "What is Space AI's knowledge graph and why does it use it?",
     answer:
-      "**VeritasGraph** is the open-source GraphRAG knowledge-graph framework that powers Space AI's AI search and answer engine. Space AI uses it because construction decisions depend on connected context: a delay links to a schedule, a cost record, a subcontractor, and a document. VeritasGraph reasons over those relationships and attaches source attribution to every answer, solving the black-box trust problem of generic AI tools.",
+      "Space AI's knowledge graph is the structured model that powers its AI search and answer engine. Space AI uses it because construction decisions depend on connected context: a delay links to a schedule, a cost record, a subcontractor, and a document. The engine reasons over those relationships and attaches source attribution to every answer, solving the black-box trust problem of generic AI tools.",
   },
   {
     id: "doc-8",
     question: "What is a knowledge graph and how does it improve AI answers in construction?",
     answer:
-      "A knowledge graph is a structured representation of project entities — projects, documents, people, schedules, costs, RFIs — and the relationships between them. Instead of matching keywords, Space AI's VeritasGraph engine performs multi-hop reasoning across those relationships, so an answer about a delay can trace through the schedule, procurement, and RFI records that caused it. This produces answers that are both more accurate and fully source-attributed.",
+      "A knowledge graph is a structured representation of project entities — projects, documents, people, schedules, costs, RFIs — and the relationships between them. Instead of matching keywords, Space AI's knowledge-graph engine performs multi-hop reasoning across those relationships, so an answer about a delay can trace through the schedule, procurement, and RFI records that caused it. This produces answers that are both more accurate and fully source-attributed.",
   },
   {
     id: "doc-9",
     question: "Can I see the source and reasoning path behind an AI answer?",
     answer:
-      "Yes. Source attribution is built into every answer Space AI produces. The VeritasGraph engine returns each response with the reasoning path it followed through the knowledge graph and citations to the underlying source documents, so you can audit exactly how and why the AI reached its conclusion.",
+      "Yes. Source attribution is built into every answer Space AI produces. Each response includes the reasoning path it followed through the knowledge graph and citations to the underlying source documents, so you can audit exactly how and why the AI reached its conclusion.",
   },
 ];
 
@@ -137,8 +136,6 @@ export default function FAQPage() {
             </details>
           ))}
         </div>
-
-        <VeritasGraphAttribution className="mx-auto mt-12 max-w-4xl" />
       </section>
     </main>
   );
