@@ -150,42 +150,15 @@ const excludedPrefixes = [
   "/locations",
 ];
 
-const monthNameToIso: Record<string, string> = {
-  January: "01", February: "02", March: "03", April: "04",
-  May: "05", June: "06", July: "07", August: "08",
-  September: "09", October: "10", November: "11", December: "12",
-};
-
-// "July 2026" -> "2026-07" so crawlers get a machine-readable freshness signal.
-function toIsoDate(display: string): string | undefined {
-  const [month, year] = display.split(" ");
-  const monthNum = monthNameToIso[month];
-  return monthNum && year ? `${year}-${monthNum}` : undefined;
-}
-
-function LastUpdatedTime({ date }: { date: string }) {
-  const iso = toIsoDate(date);
-  return (
-    <p className="text-sm text-white/40">
-      Last updated:{" "}
-      {iso ? (
-        <time dateTime={iso}>{date}</time>
-      ) : (
-        date
-      )}
-    </p>
-  );
-}
-
 export default function PageLastUpdated() {
   const pathname = usePathname();
   if (excludedPrefixes.some((p) => pathname.startsWith(p))) return null;
   const date = explicit[pathname];
   if (date) {
-    return <LastUpdatedTime date={date} />;
+    return <p className="text-sm text-white/40">Last updated: {date}</p>;
   }
   if (majorPrefixes.some((p) => pathname.startsWith(p))) {
-    return <LastUpdatedTime date="July 2026" />;
+    return <p className="text-sm text-white/40">Last updated: July 2026</p>;
   }
   return null;
 }

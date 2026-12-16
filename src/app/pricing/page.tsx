@@ -101,47 +101,8 @@ const pricingPlans = [
 ];
 
 export default function PricingPage() {
-  const productSchema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        "@id": "https://pmspace.ai/pricing/#free-plan",
-        name: "Space AI Free Tier",
-        description:
-          "Free test mode for exploring Space AI: AI token allocation, file management for up to 5 files, form builder for up to 5 forms, Form Designer access, and an isolated workspace. Test-mode access only, not intended for production projects.",
-        brand: { "@type": "Brand", name: "Space AI" },
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          url: "https://pmspace.ai/pricing/freetire/",
-        },
-      },
-      {
-        "@type": "Product",
-        "@id": "https://pmspace.ai/pricing/#enterprise-plan",
-        name: "Space AI Enterprise",
-        description:
-          "Custom-priced production deployment of Space AI with custom modules and workflows, implementation and onboarding support, integration planning, security and access configuration, and a dedicated success manager.",
-        brand: { "@type": "Brand", name: "Space AI" },
-        offers: {
-          "@type": "Offer",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          url: "https://pmspace.ai/contact-sales/",
-        },
-      },
-    ],
-  };
-
   return (
     <div className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
-      />
       {/* Hero Section */}
       <section className="py-20 relative">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(107,33,168,0.15),transparent_70%)]"></div>

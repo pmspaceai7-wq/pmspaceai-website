@@ -134,42 +134,6 @@ export default function Home() {
     ]} />
   
     <Hero  />
-
-    {/* ── CITABLE SUMMARY: self-contained, quotable paragraphs for AI answers ── */}
-    <section className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-      <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-6">
-        What is Space AI?
-      </h2>
-      <div className="space-y-5 text-white/70 text-base sm:text-lg leading-relaxed">
-        <p>
-          Space AI is an AI-native construction management platform founded in 2025
-          in Kochi, India, that helps construction teams plan, track, and deliver
-          projects using predictive analytics. It combines scheduling, cost
-          tracking, document workflows, RFI management, and AI agents in a single
-          system, replacing the spreadsheets and disconnected point tools that most
-          contractors still rely on.
-        </p>
-        <p>
-          The platform&apos;s core capability is early delay detection: Space AI
-          analyzes project schedules, site progress, and historical project data to
-          flag likely bottlenecks weeks before they affect the critical path, so
-          project managers can act while there is still time to recover schedule.
-          Teams use it for critical path scheduling, budget and cost control,
-          submittal and RFI tracking, daily field reports, and AI-assisted
-          reporting.
-        </p>
-        <p>
-          Space AI is available in a free tier for up to 3 projects, with paid
-          plans for larger teams, and it serves customers in six markets — India,
-          the United States, the UAE, the United Kingdom, Australia, and Singapore.
-          The product integrates with BIM models (IFC/BCF) and common construction
-          file formats, and it publishes an open knowledge base of 84+ guides,
-          9 free construction tools, and 24 documented competitor comparisons
-          covering Procore, Primavera P6, Smartsheet, Wrike, and others.
-        </p>
-      </div>
-    </section>
-
     <SystemOfIntelligence showFreeTierVideo />
     <DelayRiskPreview />
     <Solutions/>

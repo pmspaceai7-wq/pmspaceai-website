@@ -266,50 +266,6 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ── BY THE NUMBERS (quantified, verifiable signals) ── */}
-        <section className="pb-20">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="rounded-3xl border border-white/10 bg-white/[0.02] p-8 md:p-12"
-          >
-            <h2 className="text-2xl sm:text-3xl font-extrabold mb-4">
-              Space AI by the Numbers
-            </h2>
-            <p className="text-white/60 text-base leading-relaxed max-w-4xl mb-8">
-              Founded in 2025 in Kochi, India, Space AI is an AI-native construction
-              intelligence platform serving teams in six markets — India, the United
-              States, the UAE, the United Kingdom, Australia, and Singapore. The platform
-              ships eleven integrated modules, and we publish our knowledge openly:
-              84+ guides and articles, 9 free construction tools, and 24 documented
-              competitor comparisons and alternatives — all freely accessible without
-              registration.
-            </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-              {[
-                { value: "2025", label: "Founded" },
-                { value: "6", label: "Markets served" },
-                { value: "11", label: "Platform modules" },
-                { value: "84+", label: "Guides & articles" },
-                { value: "9", label: "Free construction tools" },
-                { value: "24", label: "Comparisons & alternatives" },
-              ].map((stat) => (
-                <div
-                  key={stat.label}
-                  className="rounded-2xl border border-white/10 bg-black/30 p-4 text-center"
-                >
-                  <div className="text-2xl sm:text-3xl font-extrabold text-white">
-                    {stat.value}
-                  </div>
-                  <div className="mt-1 text-xs sm:text-sm text-white/55">{stat.label}</div>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-        </section>
-
         {/* ── PLATFORM CAPABILITIES ── */}
         <section className="pb-20">
           <motion.div

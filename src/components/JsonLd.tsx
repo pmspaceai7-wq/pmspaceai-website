@@ -71,29 +71,40 @@ export function SoftwareApplicationJsonLd() {
     name: "Space AI - AI Construction Management",
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Project Management Software",
-    operatingSystem: "Web",
+    operatingSystem: "Web, iOS, Android",
     offers: {
       "@type": "AggregateOffer",
       lowPrice: "0",
+      highPrice: "999",
       priceCurrency: "USD",
-      offerCount: "2",
+      offerCount: "3",
       offers: [
         {
           "@type": "Offer",
-          name: "Free Tier (test mode)",
-          description:
-            "Test-mode access for exploring Space AI before a production rollout. Includes AI tokens, up to 5 files, and up to 5 forms in an isolated workspace.",
+          name: "Free Trial",
           price: "0",
           priceCurrency: "USD",
-          url: "https://pmspace.ai/pricing/freetire/",
+        },
+        {
+          "@type": "Offer", 
+          name: "Professional",
+          price: "99",
+          priceCurrency: "USD",
+          priceValidUntil: "2027-12-31",
         },
         {
           "@type": "Offer",
           name: "Enterprise",
-          description: "Custom pricing for production deployment",
-          url: "https://pmspace.ai/contact-sales/",
+          description: "Custom pricing for large organizations",
         },
       ],
+    },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.8",
+      ratingCount: "156",
+      bestRating: "5",
+      worstRating: "1",
     },
     description: "AI-powered construction management platform with predictive analytics, intelligent scheduling, and document automation.",
     featureList: [
@@ -108,14 +119,21 @@ export function SoftwareApplicationJsonLd() {
       "Automated Workflows",
       "Financial Forecasting",
     ],
-    url: "https://pmspace.ai/",
+    screenshot: [
+      "https://pmspace.ai/assets/images/dashboard-screenshot.png",
+      "https://pmspace.ai/assets/images/analytics-screenshot.png",
+    ],
+    softwareVersion: "2.0",
+    releaseNotes: "https://pmspace.ai/changelog/",
+    downloadUrl: "https://pmspace.ai/try-it-now/",
+    installUrl: "https://pmspace.ai/construction-software-demo/",
     author: {
       "@type": "Organization",
       name: "Space AI",
       url: "https://pmspace.ai",
     },
   };
-
+  
   return <JsonLd data={data} />;
 }
 

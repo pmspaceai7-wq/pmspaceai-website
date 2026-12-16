@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 
-const ReactMarkdown = dynamic(() => import("react-markdown"), { ssr: true });
+const ReactMarkdown = dynamic(() => import("react-markdown"), { ssr: false });
 
 interface MarkdownContentProps {
   content: string;

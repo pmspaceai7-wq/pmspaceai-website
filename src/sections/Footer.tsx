@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Grid3x3, Phone, ShieldCheck, MapPin, Mail } from "lucide-react";
+import { Grid3x3, Phone } from "lucide-react";
 import Link from "next/link";
 import { socialPlatforms } from "@/lib/socialPlatforms";
 import { contactNumbers } from "@/lib/contactNumbers";
@@ -436,29 +436,6 @@ export const Footer = () => {
               ))}
             </ul>
           </div>
-        </div>
-
-        {/* Trust indicators — verifiable signals shown on every page */}
-        <div className="border-t border-white/10 pt-6 mb-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white/40">
-          <span className="inline-flex items-center gap-1.5">
-            <ShieldCheck className="h-3.5 w-3.5 text-emerald-400/70" aria-hidden="true" />
-            HTTPS-secured website (SSL/TLS encrypted)
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-purple-300/70" aria-hidden="true" />
-            Offices: USA · Canada · Singapore · UAE · Saudi Arabia · Kuwait
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <Mail className="h-3.5 w-3.5 text-purple-300/70" aria-hidden="true" />
-            <a href="mailto:contact@pmspace.ai" className="hover:text-white/70 transition-colors">
-              contact@pmspace.ai
-            </a>
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <Phone className="h-3.5 w-3.5 text-purple-300/70" aria-hidden="true" />
-            Regional sales &amp; support lines
-          </span>
-          <span>Consent-based cookie controls</span>
         </div>
 
         {/* Legal section */}

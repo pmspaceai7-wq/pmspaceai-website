@@ -35,9 +35,6 @@ const intelligenceFAQs = [
 export default function Page() {
   return (
     <>
-      <h1 className="sr-only">
-        Construction Intelligence Platform — Space AI System of Intelligence
-      </h1>
       <FAQSchema faqs={intelligenceFAQs} />
       <SystemOfIntelligence />
     </>

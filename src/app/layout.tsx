@@ -12,7 +12,6 @@ import PageLastUpdated from "@/components/PageLastUpdated";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import GlobalFAQSchema from "@/components/GlobalFAQSchema";
-import GlobalServiceSchema from "@/components/GlobalServiceSchema";
 import OptionalCopilotProvider from "@/components/OptionalCopilotProvider";
 import InnerPageTopBackground from "@/components/InnerPageTopBackground";
 import AnalyticsScripts from "@/components/AnalyticsScripts";
@@ -33,7 +32,6 @@ export const metadata: Metadata = {
   description: "Space AI is an AI-powered construction management software for scheduling, cost tracking, and project delivery. Reduce delays by 23%. Start your free trial today.",
   keywords: ["construction management software", "construction project management", "AI construction software", "construction scheduling", "project management for construction", "BIM software", "construction cost management"],
   metadataBase: new URL(SITE_URL),
-  manifest: "/manifest.json",
   verification: {
     google: "RwZwSyRwzk7fxxZPEX76qxLVVGO5np1LWzjFpBd2tV4",
   },
@@ -149,7 +147,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               founders: [
                 {
                   "@type": "Person",
-                  "@id": "https://pmspace.ai/#person-bibin-prathap",
                   name: "Bibin Prathap",
                   url: "https://bibinprathap.com",
                   sameAs: [
@@ -161,7 +158,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 },
                 {
                   "@type": "Person",
-                  "@id": "https://pmspace.ai/#person-thomas-jomon",
                   name: "Thomas Jomon",
                   url: "https://pmspace.ai/space-team/",
                   sameAs: ["https://www.linkedin.com/in/thomas-jomon-45475327/"],
@@ -245,24 +241,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               name: "Space AI - AI Construction Management Software",
               applicationCategory: "BusinessApplication",
               applicationSubCategory: "Construction Project Management Software",
-              operatingSystem: "Web",
+              operatingSystem: "Web, iOS, Android",
               url: SITE_URL,
               description: "AI-powered construction management software for scheduling, cost tracking, BIM integration, and project delivery. Designed for general contractors, project managers, and construction teams.",
               keywords: "construction management software, construction project management, AI construction software, BIM software, construction scheduling, project management for construction",
               featureList: [
-                "AI-driven construction scheduling",
-                "Predictive delay analysis",
-                "Cost tracking and budget controls",
-                "Document and RFI management",
-                "BIM integration (IFC/BCF)",
-                "Field daily logs and reports",
+                "AI search with source attribution",
+                "Knowledge graph reasoning",
+                "Verifiable citations on every AI answer",
               ],
               offers: {
                 "@type": "AggregateOffer",
                 lowPrice: "0",
+                highPrice: "999",
                 priceCurrency: "USD",
-                offerCount: "2",
-                url: "https://pmspace.ai/pricing/",
+                offerCount: "3",
               },
               provider: {
                 "@id": "https://pmspace.ai/#organization",
@@ -300,65 +293,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             }),
           }}
         />
-        {/* Person Schema for founders - E-E-A-T entity clarity */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              "@id": "https://pmspace.ai/#person-bibin-prathap",
-              name: "Bibin Prathap",
-              jobTitle: "Founder & CEO",
-              url: "https://bibinprathap.com",
-              image: "https://pmspace.ai/assets/images/icononly_transparent_nobuffer.png",
-              sameAs: [
-                "https://bibinprathap.com",
-                "https://www.linkedin.com/in/bibinprathap",
-                "https://github.com/bibinprathap",
-              ],
-              worksFor: {
-                "@id": "https://pmspace.ai/#organization",
-              },
-              memberOf: {
-                "@id": "https://pmspace.ai/#organization",
-              },
-              knowsAbout: [
-                "construction management software",
-                "agentic AI for construction",
-                "construction intelligence",
-                "AI-native project delivery",
-              ],
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              "@id": "https://pmspace.ai/#person-thomas-jomon",
-              name: "Thomas Jomon",
-              jobTitle: "Co-Founder, President & Chief AI Officer",
-              url: "https://pmspace.ai/space-team/",
-              image: "https://pmspace.ai/assets/images/aboutus/jthomas.jpeg",
-              sameAs: ["https://www.linkedin.com/in/thomas-jomon-45475327/"],
-              worksFor: {
-                "@id": "https://pmspace.ai/#organization",
-              },
-              memberOf: {
-                "@id": "https://pmspace.ai/#organization",
-              },
-              knowsAbout: [
-                "enterprise AI",
-                "digital transformation",
-                "construction technology",
-                "AI strategy",
-              ],
-            }),
-          }}
-        />
       </head>
 
       <body className={twMerge("relative bg-black font-sans", inter.variable)}>        <a href="#main-content" className="skip-link">Skip to main content</a>
@@ -380,7 +314,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
           <PageLastUpdated />
           <GlobalFAQSchema />
-          <GlobalServiceSchema />
           <WhatsAppButton/>
           <Footer/>
         </div>

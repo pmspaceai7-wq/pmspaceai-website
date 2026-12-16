@@ -10,7 +10,6 @@ import {
   faqs,
   getFeaturesByCategory 
 } from "@/sections/dummyData";
-import { FAQSchema } from "@/components/SEOSchemas";
 
 export default function PlatformFeaturesPage() {
   const [activeCategory, setActiveCategory] = useState("ai-analytics");
@@ -18,7 +17,6 @@ export default function PlatformFeaturesPage() {
 
   return (
     <div className="min-h-screen bg-black text-white">
-      <FAQSchema faqs={faqs.map((faq) => ({ question: faq.question, answer: faq.answer }))} />
       {/* Hero Section */}
       <section className="container mx-auto px-4 py-20">
         <div className="text-center max-w-4xl mx-auto">
