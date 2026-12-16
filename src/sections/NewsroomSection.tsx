@@ -6,11 +6,6 @@ import { ArrowRight } from "lucide-react";
 
 const newsItems = [
   {
-    title: "Space AI raises US $10.5 million in Series A funding from Emirates Growth Fund (EGF)",
-    href: "/press/series-c-funding-announcement/",
-    image: "/assets/images/constructionsoftwareforenterprises.png",
-  },
-  {
     title: "Space AI to Bring AI-Native, Advanced Construction Management Capabilities to Microsoft Dynamics 365",
     href: "/press/series-c-funding-announcement/",
     image: "/assets/images/constructionsoftwareforenterprises.png",
@@ -29,9 +24,9 @@ export const NewsroomSection = () => {
           transition={{ duration: 0.7 }}
           className="text-center mb-12 sm:mb-16"
         >
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-300">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-300">
             Newsroom
-          </h2>
+          </h1>
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-white/70 font-light">
             Updates from Space AI
           </p>
