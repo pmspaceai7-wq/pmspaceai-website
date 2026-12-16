@@ -7,7 +7,8 @@ import { ArrowLeft, Clock, Calendar, Tag, ArrowRight } from "lucide-react";
 
 const ReactMarkdown = dynamic(
   () => import("react-markdown"),
-  { ssr: false }
+  // SSR enabled so article content is present in server HTML for AI crawlers.
+  { ssr: true }
 );
 
 interface ArticlePageProps {

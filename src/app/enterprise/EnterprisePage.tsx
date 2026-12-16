@@ -4,6 +4,7 @@
 
 import { useState } from "react";
 import { pricingPlans, faqs } from "@/sections/dummyData";
+import { FAQSchema } from "@/components/SEOSchemas";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import { TrustSecurity } from "@/sections/TrustSecurity";
@@ -28,6 +29,7 @@ export default function EnterprisePage() {
 
   return (
     <div className="min-h-screen bg-black text-white">
+      <FAQSchema faqs={faqs.map((faq) => ({ question: faq.question, answer: faq.answer }))} />
       {/* Hero Section with Side Image */}
       <section className="relative overflow-hidden bg-black text-white min-h-fit py-4 lg:py-8">
         {/* Background radial gradients */}

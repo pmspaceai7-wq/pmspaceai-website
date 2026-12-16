@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { FAQSchema } from "@/components/SEOSchemas";
 
 // Simple fade-in and slide-up variants for Framer Motion
 const fadeInUpVariants = {
@@ -52,6 +53,7 @@ export default function ClinicOperationsPage() {
 
   return (
     <div className="min-h-screen bg-black text-white">
+      <FAQSchema faqs={faqs.map((faq) => ({ question: faq.question, answer: faq.answer }))} />
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-black text-white py-6 lg:py-12">
         {/* Background radial gradients */}

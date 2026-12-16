@@ -1,6 +1,10 @@
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import { videoPosts } from "@/lib/videos";
+import { VideoSchema } from "@/components/SEOSchemas";
+
+// All video entries were first published on the site on 2026-10-19 (git history of src/lib/videos.ts).
+const VIDEO_PUBLISHED_DATE = "2026-10-19";
 
 export const dynamicParams = false;
 export const revalidate = 3600;
@@ -50,6 +54,13 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
     <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <article className="max-w-4xl mx-auto">
+          <VideoSchema
+            name={video.title}
+            description={video.description}
+            thumbnailUrl={`https://pmspace.ai${video.imageSrc ?? "/assets/images/og-image.jpeg"}`}
+            uploadDate={VIDEO_PUBLISHED_DATE}
+            embedUrl={video.youtubeUrl.replace("watch?v=", "embed/")}
+          />
           {/* Header */}
           <div className="mb-8">
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">

@@ -23,11 +23,15 @@ import { ReactNode, useMemo, useState } from "react";
 import remarkGfm from "remark-gfm";
 import { BlogPost } from "@/lib/blogs";
 import { ArticleWithAuthorSchema, pmspaceAuthors } from "@/components/AuthorSchema";
+import { FAQSchema } from "@/components/SEOSchemas";
+import { extractFaqsFromContent } from "@/lib/faq-extract";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
 
 const ReactMarkdown = dynamic(
   () => import("react-markdown"),
-  { ssr: false }
+  // SSR enabled: blog content must exist in server HTML for AI crawlers
+  // that do not execute JavaScript (GPTBot, ClaudeBot, etc.).
+  { ssr: true }
 );
 
 const textFromChildren = (children: ReactNode): string => {
@@ -84,6 +88,8 @@ export default function BlogDetailClient({
   const postUrl = `https://pmspace.ai/blogs/${post.slug}/`;
   const shareText = `${post.title} | Space AI`;
   const readTime = Math.max(3, Math.ceil(post.content.trim().split(/\s+/).length / 220));
+  // FAQPage schema generated from the visible FAQ section of the post content.
+  const blogFaqs = extractFaqsFromContent(post.content);
 
   const shareLinks = useMemo(
     () => [
@@ -287,6 +293,7 @@ export default function BlogDetailClient({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(graphDbKnowledgeGraph) }}
         />
       )}
+      {blogFaqs.length > 0 && <FAQSchema faqs={blogFaqs} />}
 
       <div className="mx-auto max-w-6xl overflow-hidden rounded-lg border border-white/10 bg-[#05030d] shadow-2xl shadow-purple-950/30">
         <div className="relative bg-[radial-gradient(circle_at_70%_8%,rgba(124,58,237,0.28),transparent_30%),linear-gradient(135deg,rgba(15,7,35,0.98),rgba(5,3,13,0.98))]">

@@ -14,6 +14,7 @@ import {
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import { FAQSchema } from "@/components/SEOSchemas";
 
 // ─── Key Features ──────────────────────────────────────────────────────────────
 const keyFeatures = [
@@ -133,6 +134,7 @@ const GeneralContractorPage = () => {
 
   return (
     <div className="bg-black text-white min-h-fit overflow-hidden">
+      <FAQSchema faqs={faqs.map((faq) => ({ question: faq.q, answer: faq.a }))} />
 
       {/* ── Hero ─────────────────────────────────────────────────────────────── */}
       <section className="relative py-10 md:py-16">

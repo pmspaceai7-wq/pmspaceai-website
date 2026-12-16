@@ -4,10 +4,24 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowLeft } from 'lucide-react';
 import { Guide } from '@/lib/guides';
+import { ArticleWithAuthorSchema, pmspaceAuthors } from '@/components/AuthorSchema';
+
+const SITE_URL = "https://pmspace.ai";
 
 export default function GuideDetailClient({ guide }: { guide: Guide }) {
+  const guideUrl = `${SITE_URL}/guides/${guide.slug}/`;
+
   return (
     <main className="relative min-h-screen w-full overflow-hidden bg-black">
+      {/* Article + author structured data for E-E-A-T */}
+      <ArticleWithAuthorSchema
+        title={guide.title}
+        description={guide.description}
+        author={pmspaceAuthors["pmspace-team"]}
+        datePublished={guide.date}
+        image={guide.imageSrc ? `${SITE_URL}${guide.imageSrc}` : undefined}
+        url={guideUrl}
+      />
       {/* Enhanced background */}
       <div className="absolute inset-0 -z-10 h-full w-full bg-black bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:32px_32px] opacity-30"></div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-br from-purple-900/10 via-transparent to-blue-900/10"></div>

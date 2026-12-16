@@ -2,16 +2,31 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowRight, CheckCircle, Clock, Tag } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle, Clock, Tag, User } from "lucide-react";
 import type { GuideArticle } from "@/lib/guideArticles";
+import { ArticleWithAuthorSchema, pmspaceAuthors } from "@/components/AuthorSchema";
+
+// Matches the publish date the site already assigns to guide articles (src/lib/guides.ts).
+const GUIDE_ARTICLE_PUBLISHED_DATE = "2026-04-30";
 
 interface Props {
   article: GuideArticle;
 }
 
 export default function GuideArticleClient({ article }: Props) {
+  const author = pmspaceAuthors["pmspace-team"];
+  const articleUrl = `https://pmspace.ai/guides/${article.slug}/`;
+
   return (
     <div className="min-h-screen bg-black text-white selection:bg-purple-500/30">
+      <ArticleWithAuthorSchema
+        title={article.title}
+        description={article.description}
+        author={author}
+        datePublished={GUIDE_ARTICLE_PUBLISHED_DATE}
+        image={article.imageSrc ? `https://pmspace.ai${article.imageSrc}` : undefined}
+        url={articleUrl}
+      />
       <header className="relative overflow-hidden border-b border-white/10 px-4 pb-16 pt-32">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(168,85,247,0.12),transparent_55%)]" />
         <div className="container relative z-10 mx-auto max-w-4xl">
@@ -36,6 +51,13 @@ export default function GuideArticleClient({ article }: Props) {
               <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-white/70">
                 <Clock className="h-3.5 w-3.5" />
                 {article.readTime}
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-white/70">
+                <User className="h-3.5 w-3.5" />
+                {author.name}
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-white/70">
+                <time dateTime={GUIDE_ARTICLE_PUBLISHED_DATE}>April 30, 2026</time>
               </span>
             </div>
 

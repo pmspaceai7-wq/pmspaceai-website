@@ -23,7 +23,7 @@ const transformToolsToGuides = (): Guide[] => {
     description: tool.description,
     imageSrc: tool.imageSrc,
     href: `/guides/${tool.slug}`,
-    author: "SPACE AI Team",
+    author: "Space AI Editorial Team",
     date: "2026-04-30",
     readTime: "5 min read",
   }));
@@ -37,7 +37,7 @@ const transformArticlesToGuides = (): Guide[] => {
     description: article.description,
     imageSrc: article.imageSrc || DEFAULT_GUIDE_IMAGE,
     href: `/guides/${article.slug}`,
-    author: "SPACE AI Team",
+    author: "Space AI Editorial Team",
     date: "2026-04-30",
     readTime: article.readTime,
   }));

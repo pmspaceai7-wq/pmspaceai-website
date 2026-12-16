@@ -181,9 +181,13 @@ export function Breadcrumbs() {
   const router = useRouter();
 
   // usePathname can return null during SSR / hydration
-  if (!pathname || pathname === "/") {
+  if (!pathname) {
     return null;
   }
+
+  // Homepage still emits BreadcrumbList JSON-LD (single Home item) so every
+  // page has breadcrumb structured data; only the visible nav is skipped.
+  const isHome = pathname === "/";
 
   const segments = pathname.split("/").filter(Boolean);
   
@@ -256,6 +260,7 @@ export function Breadcrumbs() {
       />
       
       {/* Visible Breadcrumbs */}
+      {isHome ? null : (
       <nav
         aria-label="Breadcrumb"
         className="relative z-20 w-full py-2 sm:py-2.5 mt-6 sm:mt-8"
@@ -294,6 +299,7 @@ export function Breadcrumbs() {
           </button>
         </div>
       </nav>
+      )}
     </>
   );
 }

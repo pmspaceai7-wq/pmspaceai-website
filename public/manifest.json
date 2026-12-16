@@ -1,0 +1,25 @@
+{
+  "name": "Space AI - AI-Powered Construction Management Software",
+  "short_name": "Space AI",
+  "description": "AI-powered construction management software for scheduling, cost tracking, BIM integration, and predictive project controls.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/assets/images/icononly_transparent_nobuffer.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"],
+  "lang": "en"
+}

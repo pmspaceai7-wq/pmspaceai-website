@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata = {
   title: "AI Invoice Management Software for Construction Teams | Space AI",
@@ -8,9 +9,29 @@ export const metadata = {
   alternates: { canonical: "https://pmspace.ai/tools/invoice-management-software/" },
 };
 
+// Matches the visible FAQ section rendered below.
+const faqs = [
+  {
+    question: "Can this replace our accounting system?",
+    answer:
+      "It complements accounting systems by improving intake, workflow, control, and visibility before final posting and payment.",
+  },
+  {
+    question: "Is this only for enterprise teams?",
+    answer:
+      "No. The workflow can be configured for lean teams and scaled as projects, vendors, and approval complexity grow.",
+  },
+  {
+    question: "What is the first rollout milestone?",
+    answer:
+      "Most teams start with one invoice workflow for a single business unit, then expand after establishing baseline cycle-time and exception metrics.",
+  },
+];
+
 export default function Page() {
   return (
     <main className="min-h-screen bg-black text-white">
+      <FAQSchema faqs={faqs} />
       <div className="container mx-auto py-16 px-4 max-w-4xl">
         <h1 className="text-3xl md:text-4xl font-bold mb-6">
           AI Invoice Management Software with Automation
