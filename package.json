@@ -15,7 +15,7 @@
     "geo:check": "node scripts/check-geo-integrity.mjs",
     "generate:llms": "node scripts/generate-llms-full.mjs",
     "postbuild": "node scripts/generate-image-sitemap.js",
-    "build:cf": "opennextjs-cloudflare build",
+    "build:cf": "opennextjs-cloudflare build && node -e \"require('fs').rmSync('.open-next/assets/_redirects',{force:true})\"",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "deploy:cf": "opennextjs-cloudflare deploy"
