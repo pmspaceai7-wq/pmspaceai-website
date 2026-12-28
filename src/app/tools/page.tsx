@@ -116,7 +116,7 @@ export default function ToolsIndexPage() {
             <Link href="/tools/construction-expense-management-software/" className="text-white/80 hover:text-white underline">Expense Management</Link>
             <Link href="/tools/construction-project-management-software/" className="text-white/80 hover:text-white underline">Project Management</Link>
             <Link href="/tools/construction-supply-chain-management-software/" className="text-white/80 hover:text-white underline">Supply Chain</Link>
-            <Link href="/tools/project-scheduling-software/" className="text-white/80 hover:text-white underline">Scheduling</Link>
+            <Link href="/project-scheduling-software/" className="text-white/80 hover:text-white underline">Scheduling</Link>
             <Link href="/tools/digital-signature/" className="text-white/80 hover:text-white underline">Digital Signature</Link>
             <Link href="/tools/inventory-management/" className="text-white/80 hover:text-white underline">Inventory</Link>
             <Link href="/tools/backoffice-apps/" className="text-white/80 hover:text-white underline">Backoffice Apps</Link>

@@ -618,7 +618,7 @@ export const toolsData: Tool[] = [
     title: "Space Vision | AR Site Intelligence",
     description: "AR smart glasses for construction sites. AI tracks progress hands-free, detects deviations, and generates automated reports instantly.",
     imageSrc: "/assets/images/space-vision-ar-site-intelligence.webp",
-    href: "/core/space-vision/",
+    href: "/guides/space-vision/",
     hideFromCore: true,
     keyFeatures: [
       { name: "Meta Smart Glasses Integration", icon: "Glasses" },
@@ -750,7 +750,7 @@ export const toolsData: Tool[] = [
     title: "BIM Data Extraction",
     description: "Automatically extract quantities, properties, and metadata from BIM models (Revit, IFC) so estimating and planning teams stop hand-counting components.",
     imageSrc: "/assets/images/spacebim.webp",
-    href: "/core/bim-data-extraction/",
+    href: "/guides/bim-data-extraction/",
     keyFeatures: [
       { name: "Auto Quantity Take-off", icon: "Calculator" },
       { name: "Element Property Mining", icon: "Database" },
@@ -886,7 +886,7 @@ export const toolsData: Tool[] = [
     title: "Environmental Impact Analysis AI",
     description: "AI quantifies embodied carbon, waste, and environmental impact of design and construction choices so teams can hit sustainability targets.",
     imageSrc: "/assets/images/analyticsreportingsoftware.webp",
-    href: "/core/environmental-impact-analysis-ai/",
+    href: "/guides/ai-construction-management-complete-guide/",
     keyFeatures: [
       { name: "Embodied Carbon Calculation", icon: "Leaf" },
       { name: "Material Impact Comparison", icon: "GitCompare" },

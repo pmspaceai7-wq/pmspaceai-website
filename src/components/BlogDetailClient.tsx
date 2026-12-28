@@ -435,7 +435,7 @@ export default function BlogDetailClient({
         <div className="grid gap-4 border-t border-white/10 bg-[#060411] px-5 py-6 sm:px-8 md:grid-cols-2 lg:px-14">
           {prevPost ? (
             <Link
-              href={`/blogs/${prevPost.slug}`}
+              href={prevPost.href || `/blogs/${prevPost.slug}`}
               className="group rounded-lg border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-purple-300/30 hover:bg-purple-500/10"
             >
               <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-white/40">
@@ -451,7 +451,7 @@ export default function BlogDetailClient({
           )}
           {nextPost ? (
             <Link
-              href={`/blogs/${nextPost.slug}`}
+              href={nextPost.href || `/blogs/${nextPost.slug}`}
               className="group rounded-lg border border-white/10 bg-white/[0.03] p-4 text-right transition-colors hover:border-purple-300/30 hover:bg-purple-500/10"
             >
               <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-white/40">

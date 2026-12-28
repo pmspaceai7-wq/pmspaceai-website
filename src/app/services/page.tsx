@@ -62,7 +62,7 @@ const services = [
   {
     icon: Zap,
     title: "Digital Transformation",
-    slug: "digital-transformation",
+    slug: "digital-transformation-services",
     description: "End-to-end digital transformation strategies to modernize your construction operations.",
     features: [
       "Process Automation",
@@ -75,7 +75,7 @@ const services = [
   {
     icon: Database,
     title: "Data Management",
-    slug: "data-management-service",
+    slug: "data-management-services",
     description: "Comprehensive data solutions to unify, analyze, and leverage your construction project data.",
     features: [
       "Data Integration",
@@ -101,7 +101,7 @@ const services = [
   {
     icon: Layers,
     title: "Software Integration",
-    slug: "software-injection",
+    slug: "software-integration-services",
     description: "Seamlessly integrate Space AI with your existing tools and enterprise systems.",
     features: [
       "ERP Integration",

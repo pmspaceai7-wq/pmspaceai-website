@@ -135,7 +135,7 @@ export default function AIAssistantPage() {
                   Document Management Software
                 </Link>
                 <Link
-                  href="/tools/project-scheduling-software/"
+                  href="/project-scheduling-software/"
                   className="text-blue-400 hover:text-blue-300 underline"
                 >
                   Project Scheduling Software

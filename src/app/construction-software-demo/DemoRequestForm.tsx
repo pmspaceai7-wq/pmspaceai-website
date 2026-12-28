@@ -519,7 +519,7 @@ export default function DemoRequestForm() {
               ["AI Assistant", "/tools/ai-assistant/"],
               ["Project Management", "/tools/construction-project-management-software/"],
               ["Analytics", "/tools/construction-analytics-software/"],
-              ["Scheduling", "/tools/project-scheduling-software/"],
+              ["Scheduling", "/project-scheduling-software/"],
               ["Document Management", "/tools/construction-document-management-software/"],
               ["Expense Management", "/tools/construction-expense-management-software/"],
               ["Supply Chain", "/tools/construction-supply-chain-management-software/"],

@@ -129,7 +129,7 @@ export default function ConstructionProjectManagementSoftwarePage() {
               </h2>
               <div className="flex flex-wrap gap-3">
                 <Link
-                  href="/tools/project-scheduling-software/"
+                  href="/project-scheduling-software/"
                   className="text-blue-400 hover:text-blue-300 underline"
                 >
                   Project Scheduling Software

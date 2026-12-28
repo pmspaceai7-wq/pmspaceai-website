@@ -55,10 +55,28 @@ const mergeGuidesBySlug = (...groups: Guide[][]): Guide[] => {
   return Array.from(merged.values());
 };
 
+// Slugs whose /guides/<slug> URL 308-redirects elsewhere (see next.config.mjs
+// redirects()). Hub/search cards must link straight to the destination — a link
+// to the redirect source costs an extra hop (SEO internal-link audit, Task 4.3).
+const HREF_OVERRIDES: Record<string, string> = {
+  "space-bim": "/core/space-bim/",
+  "e-sign": "/core/e-sign/",
+  "ai-lean-construction-platform": "/core/ai-lean-construction-platform/",
+  "custom-workstreams": "/core/custom-workstreams/",
+  "construction-tender-management-software": "/core/construction-tender-management-software/",
+  "space-connectors": "/core/space-connectors/",
+  "designer-workspace": "/guides/designer/",
+  "environmental-impact-analysis-ai": "/guides/ai-construction-management-complete-guide/",
+  "ultimate-construction-project-management-guide": "/guides/ultimate-construction-management-guide/",
+};
+
+const withCanonicalHref = (guide: Guide): Guide =>
+  HREF_OVERRIDES[guide.slug] ? { ...guide, href: HREF_OVERRIDES[guide.slug] } : guide;
+
 export const guidesData: Guide[] = mergeGuidesBySlug(
   transformToolsToGuides(),
   transformArticlesToGuides()
-);
+).map(withCanonicalHref);
 
 export const getAllGuides = () => guidesData;
 
