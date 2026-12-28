@@ -110,17 +110,24 @@ const INDUSTRY_PAGES = {
 
 Object.assign(FILENAME_PAGE_MAP, INDUSTRY_PAGES);
 
+function withTrailingSlash(pagePath) {
+  // Site convention is trailingSlash: true — sitemap <loc> must match the
+  // canonical (200) form, otherwise every entry 308-redirects (GSC "Page with redirect").
+  if (pagePath === '/' || pagePath === '') return '/';
+  return pagePath.endsWith('/') ? pagePath : `${pagePath}/`;
+}
+
 function getPageForImage(dir, filename) {
   // 1. Check directory mapping first (features/, usecases/)
   const topDir = dir.split('/')[0].split(path.sep)[0];
   if (DIRECTORY_PAGE_MAP[topDir]) {
-    return DIRECTORY_PAGE_MAP[topDir];
+    return withTrailingSlash(DIRECTORY_PAGE_MAP[topDir]);
   }
 
   // 2. Check filename mapping
   const nameWithoutExt = path.basename(filename, path.extname(filename)).toLowerCase();
   if (FILENAME_PAGE_MAP[nameWithoutExt]) {
-    return FILENAME_PAGE_MAP[nameWithoutExt];
+    return withTrailingSlash(FILENAME_PAGE_MAP[nameWithoutExt]);
   }
 
   // 3. Default to homepage
