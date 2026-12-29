@@ -39,7 +39,9 @@
 | `/blogs/clinic-management-with-space-ai/` | `/blogs/` |
 | `/blogs/construction-software-for-enterprises/` | `/solutions/construction-software-for-enterprises/` |
 
-The current repo generator (`src/app/sitemap.ts`) already **excludes redirect sources** — verified: `node seo-audit/test-sitemap-filter.mjs` → 0 redirect sources in generated sitemap. The live sitemap simply predates it; it corrects itself on the next deploy.
+The current repo generator (`src/app/sitemap.ts`) already **excludes redirect sources**: `getRedirectSourceMatchers()` parses every `source:` from `next.config.mjs` `redirects()` and both static (line 127) and dynamic (line 177) routes are dropped via `isRedirectSource()`. 
+
+`node seo-audit/test-sitemap-filter.mjs` run against the **stale live capture** (`seo-audit/sitemap.xml`, 2026-12-22) shows exactly the problem it exists to catch: **21 rule-matching URLs, 12 exact GSC-432 matches** — i.e. the deployed sitemap predates the filter. It corrects itself on the next deploy. **Post-deploy gate:** capture the new `sitemap.xml` over `seo-audit/sitemap.xml` and re-run the test → expect **0 LEAK** (the test now accepts a sitemap path argument: `node seo-audit/test-sitemap-filter.mjs [path]`).
 
 ## §3 — The 404s: deploy-side `dynamicParams=false` regression
 

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import SpaceBimPage from "./SpaceBimPage";
 
 
@@ -169,5 +170,15 @@ const guideData = {
 };
 
 export default function Page() {
-	return <SpaceBimPage guideData={guideData} />;
+	return (
+		<>
+			<ArticleSchema
+				headline="BIM Integration Guide"
+				description="Guide to BIM integration in construction, covering model-based workflows, clash detection, and connecting BIM data with project management."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/space-bim/"
+			/>
+			<SpaceBimPage guideData={guideData} />
+		</>
+	);
 }

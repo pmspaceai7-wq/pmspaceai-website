@@ -11,7 +11,7 @@ import {
   Building2, Lightbulb, Award, Calendar, Cog,
   MessageSquare, TrendingUp, Flag, Layers, Lock
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata: Metadata = {
   title: "Construction Project Management Best Practices | Expert Guide 2026 | Space AI",
@@ -72,6 +72,12 @@ export default function ConstructionBestPracticesPage() {
   return (
     <main className="relative min-h-screen w-full overflow-hidden bg-black">
       {/* FAQ Schema */}
+      <ArticleSchema
+        headline="Construction Project Management Best Practices"
+        description="Expert guide to construction project management best practices, covering planning, scheduling, risk control, communication, and delivery discipline."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/resources/construction-project-management-best-practices/"
+      />
       <FAQSchema faqs={faqs} />
 
       {/* Background */}

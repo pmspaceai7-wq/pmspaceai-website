@@ -32,6 +32,7 @@ import {
   Play,
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
@@ -355,6 +356,12 @@ const faqs = [
 export default function ConstructionProjectManagementSystemPage() {
   return (
     <>
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="Construction Project Management System"
+        description="End-to-end construction project management system covering scheduling, budgeting, RFIs, documents, and field coordination."
+        areaServed={["Worldwide"]}
+      />
       <FAQSchema faqs={faqs} />
 
       {/* Schema */}

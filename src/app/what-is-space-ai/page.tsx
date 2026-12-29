@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle, FileText, GitBranch, Search, ShieldCheck } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import KeyFacts from "@/components/KeyFacts";
 
 const SITE_URL = "https://pmspace.ai";
 
@@ -229,7 +230,7 @@ export default function WhatIsSpaceAIPage() {
                 ["AI Assistant", "/tools/ai-assistant/"],
                 ["Project Management", "/tools/construction-project-management-software/"],
                 ["Analytics", "/tools/construction-analytics-software/"],
-                ["Scheduling", "/tools/project-scheduling-software/"],
+                ["Scheduling", "/project-scheduling-software/"],
               ].map(([label, href]) => (
                 <Link
                   key={href}
@@ -244,6 +245,9 @@ export default function WhatIsSpaceAIPage() {
           </article>
         </div>
       </section>
+
+      {/* Citation-ready first-party facts + matching FAQPage markup */}
+      <KeyFacts />
     </main>
   );
 }

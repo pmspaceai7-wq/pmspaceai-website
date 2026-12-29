@@ -32,8 +32,16 @@ export const metadata: Metadata = {
   description: "Space AI is an AI-powered construction management software for scheduling, cost tracking, and project delivery. Reduce delays by 23%. Start your free trial today.",
   keywords: ["construction management software", "construction project management", "AI construction software", "construction scheduling", "project management for construction", "BIM software", "construction cost management"],
   metadataBase: new URL(SITE_URL),
+  manifest: "/manifest.webmanifest",
   verification: {
     google: "RwZwSyRwzk7fxxZPEX76qxLVVGO5np1LWzjFpBd2tV4",
+  },
+  alternates: {
+    canonical: SITE_URL,
+    languages: {
+      en: SITE_URL,
+      "x-default": SITE_URL,
+    },
   },
   openGraph: {
     title: "Space AI - AI-Powered Construction Management Software",
@@ -226,6 +234,74 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   url: "https://spacecrm.net",
                   applicationCategory: "BusinessApplication",
                   description: "AI-powered multi-channel CRM automating outreach across email, LinkedIn, and WhatsApp.",
+                },
+              ],
+            }),
+          }}
+        />
+        {/* Person Schema — founders & authors as top-level entities (AI visibility audit: Person/Author missing on all pages) */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Person",
+                  "@id": "https://pmspace.ai/#bibin-prathap",
+                  name: "Bibin Prathap",
+                  jobTitle: "Founder & CEO",
+                  url: "https://bibinprathap.com",
+                  image: "https://pmspace.ai/assets/images/icononly_transparent_nobuffer.png",
+                  sameAs: [
+                    "https://bibinprathap.com",
+                    "https://www.linkedin.com/in/bibinprathap",
+                    "https://github.com/bibinprathap",
+                  ],
+                  worksFor: { "@id": "https://pmspace.ai/#organization" },
+                  founderOf: { "@id": "https://pmspace.ai/#organization" },
+                  knowsAbout: [
+                    "construction technology",
+                    "AI product strategy",
+                    "software engineering",
+                    "construction management software",
+                  ],
+                },
+                {
+                  "@type": "Person",
+                  "@id": "https://pmspace.ai/#thomas-jomon",
+                  name: "Thomas Jomon",
+                  jobTitle: "Co-Founder, President & Chief AI Officer",
+                  url: "https://pmspace.ai/space-team/",
+                  image: "https://pmspace.ai/assets/images/aboutus/jthomas.jpeg",
+                  sameAs: ["https://www.linkedin.com/in/thomas-jomon-45475327/"],
+                  worksFor: { "@id": "https://pmspace.ai/#organization" },
+                  founderOf: { "@id": "https://pmspace.ai/#organization" },
+                  knowsAbout: [
+                    "enterprise AI",
+                    "digital transformation",
+                    "construction technology",
+                    "AI strategy",
+                  ],
+                },
+                {
+                  "@type": "Person",
+                  "@id": "https://pmspace.ai/#editorial-team",
+                  name: "Space AI Editorial Team",
+                  jobTitle: "Content Team",
+                  url: "https://pmspace.ai/about/",
+                  image: "https://pmspace.ai/assets/images/icononly_transparent_nobuffer.png",
+                  sameAs: [
+                    "https://www.linkedin.com/company/pmspace",
+                    "https://x.com/pmspace0707",
+                  ],
+                  worksFor: { "@id": "https://pmspace.ai/#organization" },
+                  knowsAbout: [
+                    "construction management",
+                    "construction AI",
+                    "project controls",
+                    "construction productivity research",
+                  ],
                 },
               ],
             }),

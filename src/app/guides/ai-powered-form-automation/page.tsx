@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import FormPage from "./FormPage";
 
 export const metadata: Metadata = {
@@ -243,5 +244,15 @@ const guideData = {
 };
 
 export default function Page() {
-	return <FormPage guideData={guideData} />;
+	return (
+		<>
+			<ArticleSchema
+				headline="Construction Form Automation Guide"
+				description="Guide to construction form automation with AI, covering digital forms, field data capture, approvals, and automated document workflows."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/ai-powered-form-automation/"
+			/>
+			<FormPage guideData={guideData} />
+		</>
+	);
 }

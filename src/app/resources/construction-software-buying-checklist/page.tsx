@@ -10,7 +10,7 @@ import {
   Smartphone, BarChart3, Clock, DollarSign, 
   Lock, Cloud, HeadphonesIcon, Layers, Target
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata: Metadata = {
   title: "Construction Software Evaluation Checklist | 50+ Criteria | Space AI",
@@ -472,6 +472,12 @@ export default function ConstructionSoftwareChecklistPage() {
       </section>
 
       {/* FAQ Schema */}
+      <ArticleSchema
+        headline="Construction Software Evaluation Checklist"
+        description="Construction software evaluation checklist with 50+ criteria for comparing vendors, features, security, integrations, and total cost of ownership."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/resources/construction-software-buying-checklist/"
+      />
       <FAQSchema faqs={checklistFAQs} />
     </div>
   );

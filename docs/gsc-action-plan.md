@@ -9,7 +9,8 @@
    ```powershell
    node seo-audit/check-dests.mjs          # target 263×200
    node seo-audit/verify-dest-chains.mjs   # target: OK: 0 chains
-   node seo-audit/test-sitemap-filter.mjs  # target: sitemap has 0 redirect sources
+   # re-capture live sitemap over seo-audit/sitemap.xml, then:
+   node seo-audit/test-sitemap-filter.mjs  # target: LEAK 0
    node seo-audit/internal-links.mjs       # target: 0 redirect-source links
    ```
 4. Add HSTS + subdomain noindex headers (`docs/seo-redirect-policy.md` §7, `docs/subdomain-decisions.md`).

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import IDPPage from "./IDPPage";
 import HowToSchema, { idpHowToSteps } from "@/components/HowToSchema";
 
@@ -163,6 +164,12 @@ const guideData = {
 export default function Page() {
 	return (
 		<>
+			<ArticleSchema
+				headline="The Ultimate Guide to Intelligent Document Processing"
+				description="Step-by-step guide to intelligent document processing for construction, covering automated document intake, extraction, validation, and semantic search."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/idp/"
+			/>
 			{/* HowTo Schema for Rich Snippets in Search Results */}
 			<HowToSchema
 				name="How to Set Up Intelligent Document Processing for Construction"

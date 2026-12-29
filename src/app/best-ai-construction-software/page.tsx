@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle, ClipboardList, Brain, Clock, FileText, DollarSign, Users, Zap } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 const SITE_URL = "https://pmspace.ai";
 
@@ -115,6 +116,12 @@ const caseStudies = [
 export default function BestAIConstructionSoftwarePage() {
   return (
     <main className="min-h-screen bg-black text-white">
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="Best AI Construction Software"
+        description="Space AI combines a construction knowledge graph, predictive project controls, and cited AI answers in one platform for construction teams."
+        areaServed={["Worldwide"]}
+      />
       <FAQSchema faqs={faqs} />
       <script
         type="application/ld+json"

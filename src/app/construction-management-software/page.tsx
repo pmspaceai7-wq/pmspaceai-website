@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
 import { ServiceJsonLd } from "@/components/JsonLd";
+import KeyFacts from "@/components/KeyFacts";
 import DocsCallout from "@/components/docs/DocsCallout";
 import PageSummary from "@/components/PageSummary";
 import { RelatedPages } from "@/components/InternalLinking";
@@ -411,7 +412,7 @@ export default function ConstructionManagementSoftwarePage() {
             {[
               ["Project Management", "/tools/construction-project-management-software/"],
               ["Document Management", "/tools/construction-document-management-software/"],
-              ["Scheduling", "/tools/project-scheduling-software/"],
+              ["Scheduling", "/project-scheduling-software/"],
               ["Analytics", "/tools/construction-analytics-software/"],
               ["Expense Management", "/tools/construction-expense-management-software/"],
               ["Supply Chain", "/tools/construction-supply-chain-management-software/"],
@@ -842,6 +843,9 @@ export default function ConstructionManagementSoftwarePage() {
           }),
         }}
       />
+
+      {/* Citation-ready first-party facts + matching FAQPage markup */}
+      <KeyFacts />
     </div>
   );
 }

@@ -11,6 +11,7 @@ import {
   CircleDollarSign, Percent, Lock, Infinity
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Free Construction Management Software | Space AI",
@@ -213,6 +214,12 @@ export default function FreeConstructionManagementSoftwarePage() {
   return (
     <>
       {/* Schema Markup */}
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="Free Construction Management Software"
+        description="Free construction management software with scheduling, task tracking, document management, and AI-assisted project reporting."
+        areaServed={["Worldwide"]}
+      />
       <FAQSchema faqs={faqData} />
       <script
         type="application/ld+json"

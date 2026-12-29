@@ -13,7 +13,8 @@ while ((m = regex.exec(block)) !== null) {
   const pattern = source.replace(/[.+^${}()|[\]\\]/g,'\\$&').replace(/:[^/]+\*/g,'.*').replace(/:[^/]+/g,'[^/]+');
   matchers.push(new RegExp(`^${pattern}/?$`));
 }
-const sm = fs.readFileSync('seo-audit/sitemap.xml','utf8');
+const sitemapPath = process.argv[2] || 'seo-audit/sitemap.xml';
+const sm = fs.readFileSync(sitemapPath,'utf8');
 const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]);
 const gsc = new Set(fs.readFileSync('seo-audit/urls.txt','utf8').split(/\r?\n/).filter(Boolean).map(u=>u.trimEnd('/').toLowerCase()));
 const exactGsc = new Set(fs.readFileSync('seo-audit/urls.txt','utf8').split(/\r?\n/).filter(Boolean).map(u=>u.toLowerCase()));
@@ -24,6 +25,7 @@ for (const u of urls) {
   if (exactGsc.has(u.toLowerCase())) gscExact.push(u);
 }
 console.log('matchers parsed:', matchers.length);
+console.log('sitemap tested:', sitemapPath);
 console.log('sitemap urls:', urls.length);
 console.log('LEAK - sitemap URL is an active redirect source (current code would NOT filter):', ruleLeak.length);
 ruleLeak.forEach(u=>console.log('   RULE-LEAK:', u));
