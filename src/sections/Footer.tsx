@@ -125,7 +125,7 @@ const productLinks = [
   { text: "E-Sign", href: "/core/e-sign/" },
   { text: "Space Capture", href: "/core/space-capture/" },
   { text: "Tender Management", href: "/core/construction-tender-management-software/" },
-  { text: "Space Vision", href: "/core/space-vision/" },
+  { text: "Space Vision", href: "/guides/space-vision/" },
   { text: "Smart Contracts", href: "/core/smart-contract-management/" },
   { text: "Environmental Impact Analysis", href: "/guides/ai-construction-management-complete-guide/" },
   { text: "Construction Apps", href: "/apps/" },

@@ -165,6 +165,10 @@ const pathLabels: Record<string, string> = {
   "roi-ai-construction": "ROI of AI",
 };
 
+// Breadcrumb parents that 308-redirect to their child path — no real hub page
+// exists, so don't link breadcrumbs at them (internal-link audit, Task 4.3).
+const DEAD_PARENT_CRUMBS = new Set<string>(["/customers", "/trust"]);
+
 function formatSegment(segment: string): string {
   if (pathLabels[segment]) {
     return pathLabels[segment];
@@ -217,6 +221,10 @@ export function Breadcrumbs() {
     let currentPath = "";
     segments.forEach((segment) => {
       currentPath += `/${segment}`;
+      // Segment parents that 308-redirect to their child (no real hub page
+      // exists) — linking there costs a redirect hop, so omit the crumb.
+      // See next.config.mjs redirects() (e.g. /customers, /trust).
+      if (DEAD_PARENT_CRUMBS.has(currentPath)) return;
       breadcrumbs.push({
         label: formatSegment(segment),
         href: currentPath,

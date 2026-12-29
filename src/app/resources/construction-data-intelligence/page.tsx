@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 import PageLastUpdated from "@/components/PageLastUpdated";
 
 export const metadata: Metadata = {
@@ -141,6 +141,12 @@ const resources = [
 export default function ConstructionDataIntelligencePage() {
   return (
     <main className="min-h-screen bg-black text-white">
+      <ArticleSchema
+        headline="Construction Data Intelligence and Analytics Hub"
+        description="Hub on construction data intelligence and analytics, covering project data platforms, reporting, and AI-driven insights for construction teams."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/resources/construction-data-intelligence/"
+      />
       <FAQSchema faqs={faqs} />
       <div className="container mx-auto max-w-5xl px-4 py-16 sm:px-6">
         <p className="mb-4 text-sm uppercase tracking-[0.24em] text-cyan-300/80">

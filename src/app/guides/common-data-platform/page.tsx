@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import CdpPage from "./CdpPage";
 
 
@@ -349,5 +350,15 @@ const guideData = {
 };
 
 export default function Page() {
-  return <CdpPage guideData={guideData} />;
+  return (
+    <>
+      <ArticleSchema
+        headline="Common Data Platform Guide"
+        description="Guide to common data platforms in construction, covering unified data models, integration, and single-source-of-truth project information."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/common-data-platform/"
+      />
+      <CdpPage guideData={guideData} />
+    </>
+  );
 }

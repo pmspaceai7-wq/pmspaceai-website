@@ -12,7 +12,7 @@ import {
   Calculator, TrendingUp, Settings, Smartphone,
   Calendar, DollarSign, AlertTriangle, HardHat, Sparkles
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 import { TableOfContents, TOCItem } from "@/components/TableOfContents";
 
 export const metadata: Metadata = {
@@ -115,6 +115,12 @@ export default function UltimateConstructionManagementGuidePage() {
   return (
     <main className="relative min-h-screen w-full overflow-hidden bg-black">
       {/* FAQ Schema */}
+      <ArticleSchema
+        headline="Ultimate Guide to Construction Management Software"
+        description="The definitive guide to construction management software: key features, how to choose the right platform, implementation best practices, and ROI calculations."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/ultimate-construction-management-guide/"
+      />
       <FAQSchema faqs={faqs} />
 
       {/* Background */}

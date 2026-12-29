@@ -896,7 +896,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/admin-panels</loc>
+    <loc>https://pmspace.ai/tools/admin-panels/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/admin.png</image:loc>
       <image:title>Admin</image:title>
@@ -909,7 +909,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/platform/ai</loc>
+    <loc>https://pmspace.ai/platform/ai/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/aiagent.png</image:loc>
       <image:title>Aiagent</image:title>
@@ -932,7 +932,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/all-in-one-construction-software</loc>
+    <loc>https://pmspace.ai/solutions/all-in-one-construction-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/allinoneconstructionsoftware.png</image:loc>
       <image:title>Allinoneconstructionsoftware</image:title>
@@ -940,7 +940,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/construction-analytics-software</loc>
+    <loc>https://pmspace.ai/tools/construction-analytics-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/analyticsreportingsoftware.png</image:loc>
       <image:title>Analyticsreportingsoftware</image:title>
@@ -953,7 +953,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/apps</loc>
+    <loc>https://pmspace.ai/apps/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/apps.png</image:loc>
       <image:title>Apps</image:title>
@@ -961,7 +961,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/features</loc>
+    <loc>https://pmspace.ai/features/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/cdm.png</image:loc>
       <image:title>Cdm</image:title>
@@ -1009,7 +1009,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/blogs</loc>
+    <loc>https://pmspace.ai/blogs/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/clinicmanagementfiles.png</image:loc>
       <image:title>Clinicmanagementfiles</image:title>
@@ -1037,7 +1037,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/construction-management-online</loc>
+    <loc>https://pmspace.ai/solutions/construction-management-online/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/constructionmanagmentonline.webp</image:loc>
       <image:title>Constructionmanagmentonline</image:title>
@@ -1045,7 +1045,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/blogs/best-software-for-construction-business</loc>
+    <loc>https://pmspace.ai/blogs/best-software-for-construction-business/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/constructionsoftwareforbusiness.png</image:loc>
       <image:title>Constructionsoftwareforbusiness</image:title>
@@ -1053,7 +1053,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/construction-software-for-enterprises</loc>
+    <loc>https://pmspace.ai/solutions/construction-software-for-enterprises/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/constructionsoftwareforenterprises.png</image:loc>
       <image:title>Constructionsoftwareforenterprises</image:title>
@@ -1061,7 +1061,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/best-construction-software-for-general-contractors</loc>
+    <loc>https://pmspace.ai/solutions/best-construction-software-for-general-contractors/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/constructionsoftwareforgeneralcontactors.png</image:loc>
       <image:title>Constructionsoftwareforgeneralcontactors</image:title>
@@ -1069,7 +1069,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/construction-management-software-small-business</loc>
+    <loc>https://pmspace.ai/solutions/construction-management-software-small-business/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/constructionsoftwareforsmallbuilders.png</image:loc>
       <image:title>Constructionsoftwareforsmallbuilders</image:title>
@@ -1082,7 +1082,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/construction-cost-management-software</loc>
+    <loc>https://pmspace.ai/construction-cost-management-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/costestimation.png</image:loc>
       <image:title>Costestimation</image:title>
@@ -1090,7 +1090,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/construction-crm-software</loc>
+    <loc>https://pmspace.ai/tools/construction-crm-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/crm.jpg</image:loc>
       <image:title>Crm</image:title>
@@ -1108,7 +1108,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/construction-document-management-software</loc>
+    <loc>https://pmspace.ai/tools/construction-document-management-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/documentmanagement.png</image:loc>
       <image:title>Documentmanagement</image:title>
@@ -1121,7 +1121,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/guides/email-integration</loc>
+    <loc>https://pmspace.ai/guides/email-integration/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/email.jpg</image:loc>
       <image:title>Email</image:title>
@@ -1139,7 +1139,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/equipment-checkout-app</loc>
+    <loc>https://pmspace.ai/tools/equipment-checkout-app/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/equipmentcheckoutapp.png</image:loc>
       <image:title>Equipmentcheckoutapp</image:title>
@@ -1152,7 +1152,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/e-signature-software</loc>
+    <loc>https://pmspace.ai/tools/e-signature-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/esignature.png</image:loc>
       <image:title>Esignature</image:title>
@@ -1165,7 +1165,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/construction-software-for-general-contractors</loc>
+    <loc>https://pmspace.ai/construction-software-for-general-contractors/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/general-cunstructers.webp</image:loc>
       <image:title>General Cunstructers</image:title>
@@ -1173,7 +1173,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/guides/healthcare-construction-management</loc>
+    <loc>https://pmspace.ai/guides/healthcare-construction-management/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/health-care.webp</image:loc>
       <image:title>Health Care</image:title>
@@ -1181,7 +1181,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/guides/infrastructure-construction-management</loc>
+    <loc>https://pmspace.ai/guides/infrastructure-construction-management/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/industries/infrastructure.jpg</image:loc>
       <image:title>Infrastructure</image:title>
@@ -1194,7 +1194,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/inventory-management</loc>
+    <loc>https://pmspace.ai/tools/inventory-management/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/inventorymanagement.png</image:loc>
       <image:title>Inventorymanagement</image:title>
@@ -1202,7 +1202,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/construction-expense-management-software</loc>
+    <loc>https://pmspace.ai/tools/construction-expense-management-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/invoicemanagementsystem.png</image:loc>
       <image:title>Invoicemanagementsystem</image:title>
@@ -1215,7 +1215,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/mobile-construction-management-app</loc>
+    <loc>https://pmspace.ai/mobile-construction-management-app/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/mobile1.jpeg</image:loc>
       <image:title>Mobile1</image:title>
@@ -1233,7 +1233,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/project-management</loc>
+    <loc>https://pmspace.ai/solutions/project-management/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/projectmanagementdashboard.png</image:loc>
       <image:title>Projectmanagementdashboard</image:title>
@@ -1246,7 +1246,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/project-management-for-building-construction</loc>
+    <loc>https://pmspace.ai/solutions/project-management-for-building-construction/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/projectmanagementforbuildingconstruction.png</image:loc>
       <image:title>Projectmanagementforbuildingconstruction</image:title>
@@ -1254,7 +1254,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/project-management-software-for-enterprises</loc>
+    <loc>https://pmspace.ai/solutions/project-management-software-for-enterprises/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/projectmanagementsoftwareforenterprises.png</image:loc>
       <image:title>Projectmanagementsoftwareforenterprises</image:title>
@@ -1262,7 +1262,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/solutions/project-management-software-for-small-business</loc>
+    <loc>https://pmspace.ai/solutions/project-management-software-for-small-business/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/projectmanagementsoftwareforsmallbuisnesses.png</image:loc>
       <image:title>Projectmanagementsoftwareforsmallbuisnesses</image:title>
@@ -1270,7 +1270,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/project-scheduling-software</loc>
+    <loc>https://pmspace.ai/tools/project-scheduling-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/scheduleingsoftware.webp</image:loc>
       <image:title>Scheduleingsoftware</image:title>
@@ -1278,7 +1278,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/guides/space-bim</loc>
+    <loc>https://pmspace.ai/guides/space-bim/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/spacebim.jpeg</image:loc>
       <image:title>Spacebim</image:title>
@@ -1291,7 +1291,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/tools/construction-supply-chain-management-software</loc>
+    <loc>https://pmspace.ai/tools/construction-supply-chain-management-software/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/supplychainmanagement.png</image:loc>
       <image:title>Supplychainmanagement</image:title>
@@ -1299,7 +1299,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/videos</loc>
+    <loc>https://pmspace.ai/videos/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/assets/images/vid1thumbnail.jpg</image:loc>
       <image:title>Vid1thumbnail</image:title>
@@ -1307,7 +1307,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://pmspace.ai/usecases</loc>
+    <loc>https://pmspace.ai/usecases/</loc>
     <image:image>
       <image:loc>https://pmspace.ai/usecases/admin.png</image:loc>
       <image:title>Admin</image:title>

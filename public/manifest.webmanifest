@@ -1,0 +1,48 @@
+{
+  "name": "Space AI - AI-Powered Construction Management Software",
+  "short_name": "Space AI",
+  "description": "Space AI is an AI-powered construction management software for scheduling, cost tracking, BIM integration, and project delivery, with cited AI answers grounded in a construction knowledge graph.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en",
+  "categories": ["business", "productivity", "education"],
+  "icons": [
+    {
+      "src": "/assets/images/icononly_transparent_nobuffer.png",
+      "sizes": "1280x1612",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/logo.png",
+      "sizes": "1280x1612",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Construction management software",
+      "short_name": "Platform",
+      "url": "/construction-management-software/",
+      "description": "Space AI construction management platform overview."
+    },
+    {
+      "name": "AI construction management",
+      "short_name": "AI",
+      "url": "/ai-construction-management/",
+      "description": "How Space AI applies AI to construction project management."
+    },
+    {
+      "name": "Book a demo",
+      "short_name": "Demo",
+      "url": "/construction-software-demo/",
+      "description": "Request a live Space AI demo."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import SpaceSignPage from "./SpaceSignPage";
 
 
@@ -122,6 +123,16 @@ const guideData = {
 };
 
 export default function Page() {
-	return <SpaceSignPage guideData={guideData} />;
+	return (
+		<>
+			<ArticleSchema
+				headline="Construction E-Signature Guide"
+				description="Guide to electronic signatures in construction, covering digital contract signing, audit trails, and compliant document execution."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/e-sign/"
+			/>
+			<SpaceSignPage guideData={guideData} />
+		</>
+	);
 }
 

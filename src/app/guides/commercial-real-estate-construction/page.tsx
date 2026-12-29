@@ -32,7 +32,7 @@ import {
   Warehouse,
   Lightbulb,
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 import { TableOfContents } from "@/components/TableOfContents";
 
 export const metadata: Metadata = {
@@ -813,6 +813,12 @@ export default function CommercialRealEstateConstructionGuide() {
       </section>
 
       {/* Schema */}
+      <ArticleSchema
+        headline="Commercial Real Estate Construction Management Guide"
+        description="Guide to commercial real estate construction management, covering budgeting, scheduling, delivery models, and payback-driven project decisions."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/commercial-real-estate-construction/"
+      />
       <FAQSchema faqs={faqs} />
     </div>
   );

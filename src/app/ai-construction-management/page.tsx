@@ -34,6 +34,8 @@ import {
   Rocket,
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
+import KeyFacts from "@/components/KeyFacts";
 import PageSummary from "@/components/PageSummary";
 import { RelatedPages } from "@/components/InternalLinking";
 
@@ -311,6 +313,13 @@ const faqs = [
 export default function AIConstructionManagementPage() {
   return (
     <>
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="AI Construction Management Software"
+        description="AI-powered construction management with predictive analytics, delay risk detection, and automated decision support for construction projects."
+        areaServed={["Worldwide"]}
+      />
+
       {/* FAQ Schema for Rich Snippets */}
       <FAQSchema faqs={faqs} />
 
@@ -822,6 +831,9 @@ export default function AIConstructionManagementPage() {
           />
         </section>
       </div>
+
+      {/* Citation-ready first-party facts + matching FAQPage markup */}
+      <KeyFacts />
     </>
   );
 }

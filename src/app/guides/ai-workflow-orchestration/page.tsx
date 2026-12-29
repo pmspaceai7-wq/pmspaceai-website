@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import WorkflowOrchestrationPage from "./WorkflowOrchestrationPage";
 
 
@@ -271,5 +272,15 @@ const guideData = {
 };
 
 export default function Page() {
-	return <WorkflowOrchestrationPage guideData={guideData} />;
+	return (
+		<>
+			<ArticleSchema
+				headline="AI Workflow Automation Guide"
+				description="Guide to AI workflow orchestration for construction, covering automated approvals, task routing, and cross-team process coordination."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/ai-workflow-orchestration/"
+			/>
+			<WorkflowOrchestrationPage guideData={guideData} />
+		</>
+	);
 }

@@ -504,7 +504,7 @@ export const allResources: Resource[] = [
     persona: "All",
     format: "Article",
     industry: "All",
-    href: "/tools/project-scheduling-software/",
+    href: "/project-scheduling-software/",
     image: "/assets/images/scheduleingsoftware.webp",
     readTime: "11 min read",
     keywords: ['project scheduling', 'construction schedule', 'Gantt chart', 'crew planning'],

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import EmailPage from "./EmailPage";
 
 
@@ -82,5 +83,15 @@ const guideData = {
 };
 
 export default function Page() {
-	return <EmailPage guideData={guideData} />;
+	return (
+		<>
+			<ArticleSchema
+				headline="Construction Email Integration Guide"
+				description="Guide to email integration for construction projects, covering automated correspondence logging, RFI tracking, and project communications."
+				datePublished="2026-04-30"
+				url="https://pmspace.ai/guides/email-integration/"
+			/>
+			<EmailPage guideData={guideData} />
+		</>
+	);
 }

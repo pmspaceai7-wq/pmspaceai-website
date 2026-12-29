@@ -11,7 +11,7 @@ import {
   ChevronRight, Building2, Lightbulb, Award, ThumbsUp,
   ThumbsDown, HelpCircle
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata: Metadata = {
   title: "How to Choose Construction Software | Guide 2026 | Space AI",
@@ -76,6 +76,12 @@ export default function HowToChooseConstructionSoftwarePage() {
   return (
     <main className="relative min-h-screen w-full overflow-hidden bg-black">
       {/* FAQ Schema */}
+      <ArticleSchema
+        headline="How to Choose Construction Software"
+        description="Step-by-step guide to selecting construction management software, with evaluation criteria, a vendor comparison checklist, and expert recommendations."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/how-to-choose-construction-software/"
+      />
       <FAQSchema faqs={faqs} />
 
       {/* Background */}

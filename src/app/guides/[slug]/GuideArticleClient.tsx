@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowRight, CheckCircle, Clock, Tag } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle, Clock, Tag, User } from "lucide-react";
 import type { GuideArticle } from "@/lib/guideArticles";
 
 interface Props {
@@ -36,6 +36,15 @@ export default function GuideArticleClient({ article }: Props) {
               <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-white/70">
                 <Clock className="h-3.5 w-3.5" />
                 {article.readTime}
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-white/70">
+                <User className="h-3.5 w-3.5" />
+                <Link
+                  href="/space-team/"
+                  className="underline-offset-4 transition-colors hover:text-white hover:underline"
+                >
+                  Space AI Editorial Team
+                </Link>
               </span>
             </div>
 

@@ -55,7 +55,6 @@
     "wrangler": "4.59.2"
   },
   "description": "This repository contains the Next.js website for Space AI at https://pmspace.ai.",
-  "main": "tmp-redirects.js",
   "repository": {
     "type": "git",
     "url": "https://github.com/bibinprathap/spaceai.git"

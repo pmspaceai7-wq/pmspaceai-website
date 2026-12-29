@@ -6,6 +6,10 @@ import GuideDetailClient from '@/components/GuideDetail';
 import { getAllGuides, getGuideBySlug } from '@/lib/guides';
 import GuideArticleClient from './GuideArticleClient';
 import { getAllGuideArticles, getGuideArticleBySlug } from '@/lib/guideArticles';
+import { ArticleSchema } from '@/components/SEOSchemas';
+
+const SITE_URL = 'https://pmspace.ai';
+const DEFAULT_PUBLISHED = '2026-04-30';
 
 export const dynamicParams = false;
 export const revalidate = 3600;
@@ -79,7 +83,18 @@ export async function generateStaticParams() {
 export default function GuideDetailPage({ params }: { params: { slug: string } }) {
   const article = getGuideArticleBySlug(params.slug);
   if (article) {
-    return <GuideArticleClient article={article} />;
+    return (
+      <>
+        <ArticleSchema
+          headline={article.title}
+          description={article.description}
+          image={article.imageSrc ? `${SITE_URL}${article.imageSrc}` : undefined}
+          datePublished={DEFAULT_PUBLISHED}
+          url={`${SITE_URL}/guides/${article.slug}/`}
+        />
+        <GuideArticleClient article={article} />
+      </>
+    );
   }
 
   const guide = getGuideBySlug(params.slug);
@@ -88,6 +103,17 @@ export default function GuideDetailPage({ params }: { params: { slug: string } }
     notFound();
   }
 
-  return <GuideDetailClient guide={guide} />;
+  return (
+    <>
+      <ArticleSchema
+        headline={guide.title}
+        description={guide.description}
+        image={guide.imageSrc ? `${SITE_URL}${guide.imageSrc}` : undefined}
+        datePublished={guide.date || DEFAULT_PUBLISHED}
+        url={`${SITE_URL}/guides/${guide.slug}/`}
+      />
+      <GuideDetailClient guide={guide} />
+    </>
+  );
 }
 

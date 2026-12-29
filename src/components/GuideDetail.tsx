@@ -51,12 +51,21 @@ export default function GuideDetailClient({ guide }: { guide: Guide }) {
             {guide.description}
           </p>
 
-          {/* Guide metadata */}
-          <div className="flex justify-center gap-6 text-sm text-white/60">
-            <span>By {guide.author}</span>
-            <span>•</span>
-            <span>{guide.date}</span>
-            <span>•</span>
+          {/* Guide metadata — named author byline linking to profile + semantic date */}
+          <div className="flex flex-wrap items-center justify-center gap-3 text-sm text-white/60">
+            <span>
+              By{" "}
+              <Link
+                href="/space-team/"
+                className="font-medium text-white/85 underline-offset-4 transition-colors hover:text-white hover:underline"
+              >
+                {guide.author}
+              </Link>
+              <span className="text-white/45"> · Editorial Team</span>
+            </span>
+            <span aria-hidden="true">•</span>
+            <time dateTime={guide.date}>{guide.date}</time>
+            <span aria-hidden="true">•</span>
             <span>{guide.readTime}</span>
           </div>
         </div>

@@ -35,6 +35,7 @@ import {
   Award,
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
@@ -288,6 +289,12 @@ const faqs = [
 export default function AIProjectManagementToolsPage() {
   return (
     <>
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="AI Project Management Tools"
+        description="AI project management tools for construction with scheduling, cost tracking, document workflows, and verifiable AI answers."
+        areaServed={["Worldwide"]}
+      />
       <FAQSchema faqs={faqs} />
 
       {/* Schema */}

@@ -58,7 +58,7 @@ const articles = [
     featured: false,
   },
   {
-    slug: "ai-resource-optimization",
+    slug: "ai-resource-optimization-construction",
     title: "AI-Powered Resource Optimization for Construction",
     description:
       "Discover how AI algorithms optimize labor, equipment, and material allocation across projects to maximize efficiency.",
@@ -98,7 +98,7 @@ const articles = [
     featured: false,
   },
   {
-    slug: "digital-twin-ai-integration",
+    slug: "digital-twin-construction",
     title: "Digital Twins and AI: The Next Evolution in Construction",
     description:
       "Combining digital twin technology with AI for real-time monitoring, simulation, and optimization of construction projects.",

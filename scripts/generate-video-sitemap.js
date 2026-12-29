@@ -167,6 +167,13 @@ function escapeXml(str) {
     .replace(/'/g, '&apos;');
 }
 
+function withTrailingSlash(pagePath) {
+  // Site convention is trailingSlash: true — sitemap <loc> must match the
+  // canonical (200) form, otherwise every entry 308-redirects (GSC "Page with redirect").
+  if (!pagePath || pagePath === '/') return '/';
+  return pagePath.endsWith('/') ? pagePath : `${pagePath}/`;
+}
+
 function formatDuration(seconds) {
   const hours = Math.floor(seconds / 3600);
   const minutes = Math.floor((seconds % 3600) / 60);
@@ -193,7 +200,7 @@ function generateVideoSitemap() {
     if (ext === '.mp4' && videoMetadata[file]) {
       const meta = videoMetadata[file];
       videos.push({
-        loc: meta.page || '/',
+        loc: withTrailingSlash(meta.page || '/'),
         video: {
           thumbnail_loc: `${SITE_URL}${meta.thumbnail || '/assets/images/video-placeholder.jpg'}`,
           title: meta.title,
@@ -211,7 +218,7 @@ function generateVideoSitemap() {
     if (ext === '.gif' && gifMetadata[file]) {
       const meta = gifMetadata[file];
       videos.push({
-        loc: meta.page || '/',
+        loc: withTrailingSlash(meta.page || '/'),
         video: {
           thumbnail_loc: `${SITE_URL}/videos/${file}`,
           title: meta.title,

@@ -29,7 +29,7 @@ import {
   Smartphone,
   AlertTriangle,
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata: Metadata = {
   title: "Getting Started with Space AI | Complete Setup Guide 2026",
@@ -709,6 +709,12 @@ export default function GettingStartedSpaceAIPage() {
         </div>
       </section>
 
+      <ArticleSchema
+        headline="Getting Started with Space AI"
+        description="Step-by-step guide to getting started with Space AI: account setup, workspace configuration, and onboarding your first construction project."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/getting-started-pmspace/"
+      />
       <FAQSchema faqs={faqs} />
     </div>
   );

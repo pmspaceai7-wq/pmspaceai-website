@@ -10,7 +10,7 @@ import {
   FileText, AlertTriangle, Award, Zap, Brain,
   ClipboardCheck, Lock, Activity
 } from "lucide-react";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 
 export const metadata: Metadata = {
   title: "Healthcare Construction Management Guide 2026 | Space AI",
@@ -537,6 +537,12 @@ export default function HealthcareConstructionGuidePage() {
       </section>
 
       {/* FAQ Schema */}
+      <ArticleSchema
+        headline="Healthcare Construction Management Guide"
+        description="Guide to healthcare construction management. Learn HIPAA compliance, infection control, ICRA requirements, and hospital renovation best practices."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/healthcare-construction-management/"
+      />
       <FAQSchema faqs={healthcareFAQs} />
     </div>
   );

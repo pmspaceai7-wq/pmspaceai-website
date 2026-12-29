@@ -11,6 +11,7 @@ import {
   Smartphone, Filter, Calendar, Award, Image, Send
 } from "lucide-react";
 import { FAQSchema } from "@/components/SEOSchemas";
+import { ServiceJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "Construction Punch List Software | Space AI",
@@ -234,6 +235,12 @@ export default function ConstructionPunchListPage() {
   return (
     <>
       {/* Schema Markup */}
+      {/* Service Schema — core offering */}
+      <ServiceJsonLd
+        serviceName="Construction Punch List Management Software"
+        description="AI-assisted punch list management that tracks issues, owners, and closeout status across construction projects."
+        areaServed={["Worldwide"]}
+      />
       <FAQSchema faqs={faqData} />
       <script
         type="application/ld+json"

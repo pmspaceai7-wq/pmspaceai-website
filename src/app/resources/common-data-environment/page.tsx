@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FAQSchema } from "@/components/SEOSchemas";
+import { ArticleSchema, FAQSchema } from "@/components/SEOSchemas";
 import PageLastUpdated from "@/components/PageLastUpdated";
 
 export const metadata: Metadata = {
@@ -118,6 +118,12 @@ const evaluation = [
 export default function CommonDataEnvironmentPage() {
   return (
     <main className="min-h-screen bg-black text-white">
+      <ArticleSchema
+        headline="Common Data Environment (CDE) for Construction"
+        description="Guide to common data environments (CDE) for construction, covering document control, version management, and ISO 19650-aligned information management."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/resources/common-data-environment/"
+      />
       <FAQSchema faqs={faqs} />
       <div className="container mx-auto max-w-5xl px-4 py-16 sm:px-6">
         <p className="mb-4 text-sm uppercase tracking-[0.24em] text-cyan-300/80">

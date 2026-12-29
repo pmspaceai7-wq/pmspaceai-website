@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ArticleSchema } from "@/components/SEOSchemas";
 import DesignerPage from "./DesignerPage";
 
 
@@ -98,7 +99,7 @@ const guideData = {
             ]
           },
         ],
-        accessLink: "https://pmspace.ai/designer/",
+        accessLink: "https://pmspace.ai/guides/designer/",
         accessDescription: "Access the Designer at and experience responsive design that adapts to any screen size with interactive hover effects for seamless navigation."
       },
       {
@@ -295,5 +296,15 @@ const guideData = {
 };
 
 export default function Page() {
-  return <DesignerPage guideData={guideData} />;
+  return (
+    <>
+      <ArticleSchema
+        headline="Designer Workspace Guide"
+        description="Guide to the designer workspace, covering design management, drawing coordination, and collaboration between design and construction teams."
+        datePublished="2026-04-30"
+        url="https://pmspace.ai/guides/designer/"
+      />
+      <DesignerPage guideData={guideData} />
+    </>
+  );
 }
