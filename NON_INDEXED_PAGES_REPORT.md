@@ -6,7 +6,7 @@ Based on your GSC indexed  pages list (last updated Apr 28, 2026) vs   actual pa
 
 ### 🔴 CRITICAL: Pages That SHOULD Be Indexed But Are N OTs
 
-#### 1. **Transform Folder Pages (Likely Duplicates of /platform)**
+#### 1. **Transform Folder Pages (Likely Duplicates of  /platform)**
 These pages exist but appear to be duplicates of the /platform section:
 ```
 /Transform

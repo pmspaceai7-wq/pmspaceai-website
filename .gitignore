@@ -41,3 +41,8 @@ cad-pdf-extractor/.venv/
 cad-pdf-extractor/**/__pycache__/
 cad-pdf-extractor/**/*.pyc
 cad-pdf-extractor/.pytest_cache/
+
+# cloudflare / opennext
+.open-next
+.wrangler
+.dev.vars

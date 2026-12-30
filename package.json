@@ -14,7 +14,11 @@
     "test:cad-proxy": "node --test tests/cad-pdf-backend.test.mjs",
     "geo:check": "node scripts/check-geo-integrity.mjs",
     "generate:llms": "node scripts/generate-llms-full.mjs",
-    "postbuild": "node scripts/generate-image-sitemap.js"
+    "postbuild": "node scripts/generate-image-sitemap.js",
+    "build:cf": "opennextjs-cloudflare build && node -e \"require('fs').rmSync('.open-next/assets/_redirects',{force:true})\"",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "deploy:cf": "opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "@activepieces/piece-webhook": "^0.1.14",
@@ -37,6 +41,7 @@
     "tailwind-merge": "^2.6.1"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "1.15.1",
     "@svgr/webpack": "^8.1.0",
     "@types/leaflet": "^1.9.20",
     "@types/node": "^20",
@@ -46,7 +51,8 @@
     "eslint-config-next": "14.2.5",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "4.59.2"
   },
   "description": "This repository contains the Next.js website for Space AI at https://pmspace.ai.",
   "repository": {
